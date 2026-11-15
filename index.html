@@ -5,31 +5,32 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cloud.umami.is; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src https://raw.githubusercontent.com https://docs.google.com https://*.googleusercontent.com https://gateway.umami.is https://app.kit.com; base-uri 'none'; form-action 'none'">
 <title>Arc Lab: the series skill behind Your Trainer Arc</title>
-<meta name="description" content="A code toolkit for voted, animated story series: our code draws every frame. The method behind Your Trainer Arc, whose Instagram account got 4M views in 20 days. $24 once, works-or-refund guarantee, free playbook.">
+<meta name="description" content="A code toolkit for voted, animated story series: our code draws every frame. The method behind Your Trainer Arc, whose Instagram account got 5.1M views in 30 days. $24 once, works-or-refund guarantee, free playbook.">
 <link rel="canonical" href="https://arclabstudios.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Arc Lab">
 <meta property="og:title" content="Arc Lab: the series skill behind Your Trainer Arc">
-<meta property="og:description" content="A code toolkit for voted, animated story series: our code draws every frame. The method behind Your Trainer Arc, whose Instagram account got 4M views in 20 days. $24 once, works-or-refund guarantee, free playbook.">
+<meta property="og:description" content="A code toolkit for voted, animated story series: our code draws every frame. The method behind Your Trainer Arc, whose Instagram account got 5.1M views in 30 days. $24 once, works-or-refund guarantee, free playbook.">
 <meta property="og:url" content="https://arclabstudios.com/">
 <meta property="og:image" content="https://arclabstudios.com/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Arc Lab. Your idea. A series people vote on.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#050506">
+<meta name="theme-color" content="#08080B">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=28">
+<link rel="stylesheet" href="assets/v2.css?v=7">
 <script defer src="assets/links.js?v=1"></script>
 <script defer src="assets/site.js?v=20"></script>
 <script defer src="assets/wall.js?v=1"></script>
+<script defer src="assets/fx.js?v=2"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arclabstudios.com/#org","name":"Arc Lab","url":"https://arclabstudios.com/","email":"contact@arclabstudios.com","logo":"https://arclabstudios.com/assets/apple-touch-icon.png"},{"@type":"Product","name":"Arc Lab Series Skill","description":"A Claude Code skill that writes, voices and animates a short series from one idea, drawn in code, with an audience vote at the end of every episode.","brand":{"@id":"https://arclabstudios.com/#org"},"offers":{"@type":"Offer","price":"24.00","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://arclabstudios.com/#pricing","seller":{"@id":"https://arclabstudios.com/#org"}}}]}</script>
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Skip to the page</a>
 
 <header class="bar">
@@ -38,62 +39,70 @@
     Arc Lab
   </a>
   <nav class="bar-nav" aria-label="On this page">
-    <a href="#proof">Results</a>
-    <a href="#made">Made with it</a>
-    <a href="#watch">Fan series</a>
+    <a href="#made">Watch</a>
     <a href="#how">How it works</a>
+    <a href="#proof">Results</a>
     <a href="#pricing">Pricing</a>
-    <a href="#lessons">Lessons</a>
+    <a href="#faq">Questions</a>
   </nav>
   <div class="bar-acts"><a class="bar-free" href="#join" data-join data-place="bar">Free playbook</a><a class="bar-cta" href="#pricing" data-show="public" hidden>Get the skill</a></div>
 </header>
 
 <main id="main">
-  <!-- 1. the opening: one full-screen shot, one line -->
-  <section class="open" aria-labelledby="open-h">
-    <div class="open-back" aria-hidden="true"><div class="open-wall"></div></div>
-    <div class="open-in">
-      <p class="kicker">The series skill behind Your Trainer Arc</p>
-      <h1 id="open-h"><span class="hl"><span>Your idea.</span></span> <span class="hl"><span>A series people vote on.</span></span></h1>
-      <p class="open-sub">Type one idea. The skill writes, voices, animates and checks every episode. You approve three times.</p>
-      <p class="open-perk dm-perk" data-dm-playbook hidden><a href="#join" data-join data-place="dm-banner">Here for the free playbook? Get it here</a></p>
+  <!-- behind the hero: the real covers drifting in tilted columns (drawn by site.js), faded toward the words -->
+  <div class="hero-back" aria-hidden="true"><div class="open-wall"></div></div>
+
+  <!-- 1. hero: the line on the left, a real episode playing on the right -->
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="hero-copy">
+      <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>The series skill behind Your Trainer Arc</p>
+      <h1 id="hero-h">Your idea.<br>A series people <span class="scrawl">vote&nbsp;on.<svg viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path d="M6 30 C 70 8, 150 6, 294 22"/><path class="scrawl-2" d="M40 36 C 110 22, 190 20, 262 30"/></svg></span></h1>
+      <p class="hero-sub">Type one idea. The skill writes, voices, animates and checks every episode in Claude Code. You approve three times. Your viewers vote on what happens next.</p>
+      <p class="dm-perk" data-dm-playbook hidden><a href="#join" data-join data-place="dm-banner">Here for the free playbook? Get it here</a></p>
       <div class="hero-buy" data-show="public" hidden>
-        <div class="hero-btns"><a class="pill pill-xl" href="#pricing" data-buy="public" data-place="hero">Get the Series Skill<span class="pill-ic" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="pill pill-xl pill-line" href="#join" data-join data-place="hero-free">Get the free playbook</a></div>
-        <p class="hb-note">Series Skill: <b>$24</b> once. It works, or your money back. The playbook is free.</p>
-      </div>
-      <a class="link-play hero-vote" href="#made">Play an episode and vote</a>
-    </div>
-    <a class="cue" href="#proof" aria-label="Scroll to the numbers"><span></span></a>
-  </section>
-
-  <!-- 2. the proof, said once -->
-  <section class="proof" id="proof" aria-labelledby="proof-h">
-    <h2 id="proof-h" class="statement rv"><span>4 million views.</span> <span class="dim">20 days.</span></h2>
-    <p class="proof-note rv">On Your Trainer Arc's Instagram, 20 October to 8 November. 81% of the views came from people who didn't follow us yet.</p>
-
-    <div class="proof-block">
-      <h3 class="receipts-h rv">What the views turned into.</h3>
-      <ol class="path" aria-label="What the views turned into, step by step">
-        <li class="rv"><small>Watched</small><b>939,264</b><span>different people</span></li>
-        <li class="rv"><small>Followed</small><b>24,944</b><span>followers, up from 690 on 1&nbsp;October</span></li>
-        <li class="rv"><small>Messaged</small><b>25,000+</b><span>automatic DMs sent since 2&nbsp;November</span></li>
-      </ol>
-      <p class="proof-note rv">Our numbers, not a promise of yours.</p>
-      <div class="path-cta rv">
-        <a class="pill" href="#pricing" data-buy="public" data-place="proof" data-show="public" hidden>Start your own series<span class="pill-ic" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="pill pill-line" href="how-we-count.html">See the screenshots</a>
+        <div class="hero-btns"><a class="pill pill-xl" href="#pricing" data-buy="public" data-place="hero">Get the Series Skill<span class="pill-ic" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="pill pill-xl pill-line" href="#join" data-join data-place="hero-free">Free playbook</a></div>
+        <p class="hb-note"><b>$24</b> once. It works, or your money back.</p>
       </div>
     </div>
+
+    <figure class="hero-show">
+      <div class="phone">
+        <video id="reel" src="assets/yta/montage.mp4" poster="assets/yta/montage_poster.jpg" muted loop playsinline preload="metadata" controls aria-label="Highlights from Parts 1 to 6 of Your Trainer Arc, without sound"></video>
+      </div>
+      <div class="poll" aria-label="The real Part 1 poll on Instagram: 14.4K votes">
+        <p class="poll-h">Every part ends on a vote</p>
+        <p class="poll-pills" aria-hidden="true"><span>1</span><span>2</span><span>3</span></p>
+        <p class="poll-n"><b>14.4K</b> votes on Part 1</p>
+      </div>
+      <figcaption>Your Trainer Arc, our fan series. Parts 1 to 6 in 18 seconds.</figcaption>
+    </figure>
+
+    <ul class="hero-stats" aria-label="Your Trainer Arc on Instagram, the 30 days to 15 November">
+      <li><b>5.1M</b><span>views in the last 30 days</span></li>
+      <li><b>79.9%</b><span>from people who didn't follow us yet</span></li>
+      <li><b>30,572</b><span>followers, up from 690 on 1 October</span></li>
+      <li class="hero-stats-note"><a href="how-we-count.html">Our numbers, not a promise of yours. See the screenshots</a></li>
+    </ul>
   </section>
 
-  <!-- 3c. what the skill itself made: Day 23, episode 1, playable up to its real vote -->
-  <section class="made" id="made" aria-labelledby="made-h">
-    <h2 id="made-h" class="statement-sm rv">This one the skill made.</h2>
-    <p class="lead rv">Day 23 is our own series, made with the Series Skill from one idea. Play episode 1, then vote.</p>
+  <!-- a slow ribbon of real votes between the hero and the work -->
+  <div class="ribbon" aria-hidden="true"><div class="ribbon-track">
+    <span><i class="p1"></i>Part 1 <b>14.4K votes</b></span><span><i class="p2"></i>Part 2 <b>15.4K votes</b></span><span><i class="p3"></i>Part 3 <b>12.3K votes</b></span><span><i class="p1"></i>Part 4 <b>12.1K votes</b></span><span><i class="p2"></i>Part 5 <b>14K votes</b></span><span><i class="p3"></i>Part 6 <b>10.4K votes</b></span><span><i class="p1"></i>Day 23 <b>67% chose the police car</b></span>
+    <span><i class="p1"></i>Part 1 <b>14.4K votes</b></span><span><i class="p2"></i>Part 2 <b>15.4K votes</b></span><span><i class="p3"></i>Part 3 <b>12.3K votes</b></span><span><i class="p1"></i>Part 4 <b>12.1K votes</b></span><span><i class="p2"></i>Part 5 <b>14K votes</b></span><span><i class="p3"></i>Part 6 <b>10.4K votes</b></span><span><i class="p1"></i>Day 23 <b>67% chose the police car</b></span>
+  </div></div>
+
+  <!-- 2. watch: an episode the skill made, playable up to its real vote -->
+  <section class="sec made" id="made" aria-labelledby="made-h">
+    <div class="sec-head">
+      <p class="sec-tag">Watch</p>
+      <h2 id="made-h">This episode, the skill made. Play it, then vote.</h2>
+      <p class="lead">Day 23 is our own series, made with the Series Skill from one idea. Every episode opens on the last one's vote.</p>
+    </div>
     <div class="vd made-vd rv" data-voters="">
       <figure class="made-shot">
-        <div class="device-frame"><div class="device-screen">
+        <div class="phone phone-sm">
           <video src="assets/d23/ep1.mp4" poster="assets/d23/ep1_poster.jpg" playsinline preload="none" controls aria-label="Day 23, episode 1, with sound"></video>
-        </div></div>
+        </div>
         <figcaption>Day 23, episode 1. 38 seconds, sound on.</figcaption>
       </figure>
       <div class="vd-panel">
@@ -109,278 +118,289 @@
           <div>
             <p class="vd-tag">So episode 2 was written from the vote</p>
             <p class="vd-title">You run for the police car.</p>
-            <p class="vd-meta">Every Day 23 episode since starts from the last one's vote.</p>
           </div>
           <a class="pill" href="try.html">Try it with your idea<span class="pill-ic" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
         </div>
       </div>
     </div>
-    <div class="d23-shelf">
-      <h3 class="receipts-h rv">Six episodes so far. All of them made with the skill.</h3>
-      <ol class="reel-row d23-row rv" aria-label="Day 23 episodes 1 to 6">
-        <li><a href="https://www.instagram.com/day23.series/reels/"><img src="assets/d23/cover_a.jpg" width="432" height="768" loading="lazy" alt="Day 23 episode 1 cover: You slept through it."><span><b>Episode 1</b></span></a></li>
-        <li><a href="https://www.instagram.com/day23.series/reels/"><img src="assets/d23/cover_ep2.jpg" width="432" height="768" loading="lazy" alt="Day 23 episode 2 cover: The keys aren't in it."><span><b>Episode 2</b></span></a></li>
-        <li><a href="https://www.instagram.com/day23.series/reels/"><img src="assets/d23/cover_ep3.jpg" width="432" height="768" loading="lazy" alt="Day 23 part 3 cover: The whole town heard you."><span><b>Episode 3</b></span></a></li>
-        <li><a href="https://www.instagram.com/day23.series/reels/"><img src="assets/d23/cover_ep4.jpg" width="432" height="768" loading="lazy" alt="Day 23 part 4 cover: Don't make a sound."><span><b>Episode 4</b></span></a></li>
-        <li><a href="https://www.instagram.com/day23.series/reels/"><img src="assets/d23/cover_ep5.jpg" width="432" height="768" loading="lazy" alt="Day 23 part 5 cover: Who's at the door?"><span><b>Episode 5</b></span></a></li>
-        <li><a href="https://www.instagram.com/day23.series/reels/"><img src="assets/d23/cover_ep6.jpg" width="432" height="768" loading="lazy" alt="Day 23 part 6 cover: The bridge is full of them."><span><b>Episode 6</b></span></a></li>
+
+    <div class="shelf rv">
+      <div class="shelf-head"><h3>Day 23: six episodes, all made with the skill</h3><a href="https://www.instagram.com/day23.series/reels/">Watch on Instagram</a></div>
+      <ol class="covers" aria-label="Day 23 episodes 1 to 6">
+        <li><a href="https://www.instagram.com/day23.series/reels/"><img src="assets/d23/cover_a.jpg" width="432" height="768" loading="lazy" alt="Day 23 episode 1 cover: You slept through it."><span>Ep 1</span></a></li>
+        <li><a href="https://www.instagram.com/day23.series/reels/"><img src="assets/d23/cover_ep2.jpg" width="432" height="768" loading="lazy" alt="Day 23 episode 2 cover: The keys aren't in it."><span>Ep 2</span></a></li>
+        <li><a href="https://www.instagram.com/day23.series/reels/"><img src="assets/d23/cover_ep3.jpg" width="432" height="768" loading="lazy" alt="Day 23 part 3 cover: The whole town heard you."><span>Ep 3</span></a></li>
+        <li><a href="https://www.instagram.com/day23.series/reels/"><img src="assets/d23/cover_ep4.jpg" width="432" height="768" loading="lazy" alt="Day 23 part 4 cover: Don't make a sound."><span>Ep 4</span></a></li>
+        <li><a href="https://www.instagram.com/day23.series/reels/"><img src="assets/d23/cover_ep5.jpg" width="432" height="768" loading="lazy" alt="Day 23 part 5 cover: Who's at the door?"><span>Ep 5</span></a></li>
+        <li><a href="https://www.instagram.com/day23.series/reels/"><img src="assets/d23/cover_ep6.jpg" width="432" height="768" loading="lazy" alt="Day 23 part 6 cover: The bridge is full of them."><span>Ep 6</span></a></li>
       </ol>
+    </div>
+
+    <div class="shelf rv" id="watch">
+      <div class="shelf-head"><h3>Your Trainer Arc: where the method started</h3><a href="https://www.youtube.com/@yourtrainerarc/shorts">Watch on YouTube</a></div>
+      <ol class="covers covers-scroll" aria-label="Parts 1 to 20 of Your Trainer Arc">
+        <li><a href="https://youtube.com/shorts/gtaL6tqougE"><img src="assets/yta/cover_p1.jpg" width="432" height="768" loading="lazy" alt="Part 1 cover: No Pokémon. No Poké Balls."><span>Part 1</span></a></li>
+        <li><a href="https://youtube.com/shorts/ZtN7Vpp41gI"><img src="assets/yta/cover_p2.jpg" width="432" height="768" loading="lazy" alt="Part 2 cover: 23 seconds to free it."><span>Part 2</span></a></li>
+        <li><a href="https://youtube.com/shorts/cP_c-swfRIc"><img src="assets/yta/cover_p3.jpg" width="432" height="768" loading="lazy" alt="Part 3 cover: It fired everything."><span>Part 3</span></a></li>
+        <li><a href="https://youtube.com/shorts/3qeuwRZTZ5U"><img src="assets/yta/cover_p4.jpg" width="432" height="768" loading="lazy" alt="Part 4 cover: Who was waiting inside?"><span>Part 4</span></a></li>
+        <li><a href="https://youtube.com/shorts/NoYyJjhd0Z4"><img src="assets/yta/cover_p5.jpg" width="432" height="768" loading="lazy" alt="Part 5 cover: Which one is yours?"><span>Part 5</span></a></li>
+        <li><a href="https://youtube.com/shorts/NE2itZXlHsI"><img src="assets/yta/cover_p6.jpg" width="432" height="768" loading="lazy" alt="Part 6 cover: How did he know?"><span>Part 6</span></a></li>
+        <li><a href="https://youtube.com/shorts/clw81dJMsaw"><img src="assets/yta/cover_p7.jpg" width="432" height="768" loading="lazy" alt="Part 7 cover: Make him talk."><span>Part 7</span></a></li>
+        <li><a href="https://youtube.com/shorts/qzHevKpGcFw"><img src="assets/yta/cover_p8.jpg" width="432" height="768" loading="lazy" alt="Part 8 cover: 8 badges. 1 big problem."><span>Part 8</span></a></li>
+        <li><a href="https://youtube.com/shorts/DCs7PqcAOAY"><img src="assets/yta/cover_p9.jpg" width="432" height="768" loading="lazy" alt="Part 9 cover: First catch. It fought back."><span>Part 9</span></a></li>
+        <li><a href="https://youtube.com/shorts/oTN2Ooqzg9s"><img src="assets/yta/cover_p10.jpg" width="432" height="768" loading="lazy" alt="Part 10 cover: Poisoned. Still won."><span>Part 10</span></a></li>
+        <li><a href="https://youtube.com/shorts/DHh36ngw2Dc"><img src="assets/yta/cover_p11.jpg" width="432" height="768" loading="lazy" alt="Part 11 cover: Three balls. Zero caught."><span>Part 11</span></a></li>
+        <li><a href="https://youtube.com/shorts/ZDFiPE47QLM"><img src="assets/yta/cover_p12.jpg" width="432" height="768" loading="lazy" alt="Part 12 cover: It never sleeps."><span>Part 12</span></a></li>
+        <li><a href="https://youtube.com/shorts/OBD03anaiNA"><img src="assets/yta/cover_p13.jpg" width="432" height="768" loading="lazy" alt="Part 13 cover: The bigger they are..."><span>Part 13</span></a></li>
+        <li><a href="https://youtube.com/shorts/Dx58-thsl2c"><img src="assets/yta/cover_p14.jpg" width="432" height="768" loading="lazy" alt="Part 14 cover: Level ten. Then him."><span>Part 14</span></a></li>
+        <li><a href="https://youtube.com/shorts/TcntIXxnTV0"><img src="assets/yta/cover_p15.jpg" width="432" height="768" loading="lazy" alt="Part 15 cover: He took off his hat."><span>Part 15</span></a></li>
+        <li><a href="https://youtube.com/shorts/fd8ElpAAWdA"><img src="assets/yta/cover_p16.jpg" width="432" height="768" loading="lazy" alt="Part 16 cover: Something is burning."><span>Part 16</span></a></li>
+        <li><a href="https://youtube.com/shorts/BGiayYBDGrs"><img src="assets/yta/cover_p17.jpg" width="432" height="768" loading="lazy" alt="Part 17 cover: The net at the foot of Mt. Moon, burning."><span>Part 17</span></a></li>
+        <li><a href="https://youtube.com/shorts/_m5h_NqDs70"><img src="assets/yta/cover_p18.jpg" width="432" height="768" loading="lazy" alt="Part 18 cover: It's evolving."><span>Part 18</span></a></li>
+        <li><a href="https://youtube.com/shorts/k7-w1EXDE4A"><img src="assets/yta/cover_p19.jpg" width="432" height="768" loading="lazy" alt="Part 19 cover: Into the dark."><span>Part 19</span></a></li>
+        <li><a href="https://youtube.com/shorts/t1FBPWBT-9c"><img src="assets/yta/cover_p20.jpg" width="432" height="768" loading="lazy" alt="Part 20 cover: The moon crater inside Mt. Moon."><span>Part 20</span></a></li>
+      </ol>
+      <p class="fine">Your Trainer Arc is free to watch. The skill ships with original characters only.</p>
     </div>
   </section>
 
-  <!-- 5c. series that buyers made with the skill (shown with their OK) -->
-  <section class="byyou-sec" id="made-by-you" aria-labelledby="byyou-h">
-    <h2 id="byyou-h" class="statement-sm rv">Made by you.</h2>
-    <p class="lead rv">Three Instagram pages that started their own series with the skill.</p>
-    <ul class="byyou rv">
-      <li>
-        <a href="https://www.instagram.com/ladiesnightsglist/reel/DfU2ZbOPPEE/">
-          <img src="assets/madeby/ladiesnight.jpg" width="300" height="533" loading="lazy" alt="A cartoon rooftop bar at night, from the Ladies Night series, episode 1">
-          <span class="by-who">@ladiesnightsglist</span>
-          <span class="by-what">A nightlife page in Singapore. Episode 1: a drink, no name. Who sent it?</span>
-          <span class="by-views"><b>1,991</b> views on episode 1</span>
-        </a>
-      </li>
-      <li>
-        <a href="https://www.instagram.com/scrapandrollmma/reel/DfSuLPlSQUu/">
-          <img src="assets/madeby/scrapandroll.jpg" width="300" height="533" loading="lazy" alt="A cartoon fighter kneeling in the cage after losing, captioned You lose">
-          <span class="by-who">@scrapandrollmma</span>
-          <span class="by-what">An MMA news page. A fighter's story: 30 days to make it, then one shot at the league.</span>
-          <span class="by-views"><b>4,649</b> views on two episodes</span>
-        </a>
-      </li>
-      <li>
-        <a href="https://www.instagram.com/onewayout.daily/reel/DfR6Aljs0lb/">
-          <img src="assets/madeby/onewayout.jpg" width="300" height="533" loading="lazy" alt="A cartoon prison guard with a lantern on a wooden lookout at night, from One Way Out">
-          <span class="by-who">@onewayout.daily</span>
-          <span class="by-what">A brand-new escape-riddle page. A new death-trap every day.</span>
-          <span class="by-views"><b>3,238</b> views on three episodes</span>
-        </a>
-      </li>
-    </ul>
-    <p class="fine rv">Shown with each creator\'s OK.</p>
+  <!-- 3. how it works: three moves, then the run itself -->
+  <section class="sec how" id="how" aria-labelledby="how-h">
+    <div class="sec-head">
+      <p class="sec-tag">How it works</p>
+      <h2 id="how-h">One idea in. A finished episode out.</h2>
+      <p class="lead">The skill does every step in between. It stops three times for your OK.</p>
+    </div>
+    <div class="how-grid">
+      <ol class="moves rv">
+        <li>
+          <span class="move-n">1</span>
+          <div><h3>Type your idea</h3><p>One sentence in Claude Code. The skill builds the world, the characters and the story's rules.</p></div>
+        </li>
+        <li>
+          <span class="move-n">2</span>
+          <div><h3>Approve three times</h3><p>The script, the look, then the finished frames. The skill does the voices, the shots and the sound.</p></div>
+        </li>
+        <li>
+          <span class="move-n">3</span>
+          <div><h3>Post it. Let them vote.</h3><p>You get the video, three covers, captions and the pinned vote comment. The winning vote writes the next episode.</p></div>
+        </li>
+      </ol>
+      <figure class="term rv" id="term">
+        <div class="term-bar"><i></i><i></i><i></i><span>arc-lab-series</span></div>
+        <div class="term-body" aria-hidden="true">
+          <p class="t-cmd"><span class="t-p">&gt;</span> <span class="t-typed">You wake up 23 days after the world ended. A stray dog knows the way out. Viewers vote every episode.</span></p>
+          <p class="t-ln" data-n="0"><span class="t-ok">✓</span> Series bible <em>4 rules of the world, 4 mysteries, 4 planted clues</em></p>
+          <p class="t-ln t-you" data-n="1"><span class="t-ok">✓</span> Episode 1 script <em>38 seconds, a cliffhanger and a three-way vote</em> <b>approved by you</b></p>
+          <p class="t-ln" data-n="2"><span class="t-ok">✓</span> Voices <em>the narrator, every word checked against the script</em></p>
+          <p class="t-ln t-you" data-n="3"><span class="t-ok">✓</span> The look <em>the patient, the dog and the dead, drawn in code</em> <b>approved by you</b></p>
+          <p class="t-ln" data-n="4"><span class="t-ok">✓</span> Build <em>every shot, split across parallel agents</em></p>
+          <p class="t-ln" data-n="5"><span class="t-ok">✓</span> Sound <em>effects and ambience, mixed for Shorts and Reels</em></p>
+          <p class="t-ln t-you" data-n="6"><span class="t-ok">✓</span> Frame check <em>every frame reviewed, 7 fixes, then the full render</em> <b>approved by you</b></p>
+          <p class="t-ln t-done" data-n="7"><span class="t-ok">▶</span> Episode 1 ready <em>video, 3 cover options, captions and the pinned vote comment</em></p>
+        </div>
+        <p class="sr">A run of the skill: you type an idea, then the skill builds the series bible, the script (you approve), the voices, the look (you approve), the shots, the sound and a frame check (you approve), and hands you a finished episode with its posting pack.</p>
+        <figcaption>An illustration of one run. <a href="try.html">Try it with your own idea</a></figcaption>
+      </figure>
+    </div>
   </section>
 
-  <!-- 5b. plain Claude vs the skill: a real test, 5 Nov -->
-  <section class="cmp-sec" id="compare" aria-labelledby="cmp-h">
-    <h2 id="cmp-h" class="statement-sm rv">Plain Claude makes a clip. The skill makes a series.</h2>
-    <p class="lead rv">We gave plain Claude Code the same scene, with no skill.</p>
+  <!-- 4. results: what the views turned into, the side-by-side test, and buyers' pages -->
+  <section class="sec proof" id="proof" aria-labelledby="proof-h">
+    <div class="sec-head">
+      <p class="sec-tag">Results</p>
+      <h2 id="proof-h">5.1 million views in 30 days. Here's what they turned into.</h2>
+      <p class="lead">Your Trainer Arc's Instagram, the 30 days to 15 November.</p>
+    </div>
+    <ol class="path rv" aria-label="What the views turned into, step by step">
+      <li><small>Watched</small><b>1,122,361</b><span>different people</span></li>
+      <li><small>Followed</small><b>30,572</b><span>followers, up from 690 on 1&nbsp;October</span></li>
+      <li><small>Voted</small><b>100K+</b><span>votes on what happens next, across the series</span></li>
+      <li><small>Messaged</small><b>25,000+</b><span>automatic DMs sent since 2&nbsp;November</span></li>
+    </ol>
+    <p class="path-foot rv">Our numbers, not a promise of yours. <a href="how-we-count.html">See every screenshot</a></p>
 
-
-    <div class="cmp rv">
-      <h3 class="cmp-h">The opening of Day 23, episode 6</h3>
+    <div class="cmp rv" id="compare">
+      <div class="cmp-copy">
+        <h3>Plain Claude makes a clip. The skill makes a series.</h3>
+        <p>We gave plain Claude Code the opening of Day 23, episode 6, with no skill. Same model, same scene.</p>
+        <details class="cmp-how">
+          <summary>How we ran the test</summary>
+          <p>On 5 November 2026 we asked plain Claude Code (the same model, Claude Opus) for the scene in an empty folder, with no skill and no voice service, and allowed it an hour. It finished on its own in 12 minutes. It could still read our computer's own short notes, so it had a little more help than a fresh install would. The plain video is shown whole. Ours is a 15-second cut from the posted episode.</p>
+          <p>What we typed: <q>The first 15 seconds of an episode of my zombie survival series Day 23. A boy, a girl and their dog push off from a wooden creek house in a small rowboat at dawn while zombies stumble out of the house behind them. Open with a hook card, show a DAY 23 &middot; 8:08 AM corner label and last episode's vote result, add captions. Make it look good enough to post.</q></p>
+        </details>
+      </div>
       <div class="cmp-pair">
         <figure class="cmp-side">
           <p class="cmp-who">Plain Claude Code</p>
           <div class="cmp-screen"><video src="assets/compare/plain_day23.mp4" poster="assets/compare/plain_day23.jpg" playsinline preload="none" controls aria-label="Plain Claude Code's Day 23 opening, with sound"></video></div>
-          <figcaption><b>A 15-second clip</b>, made in 12 minutes. It looks good.</figcaption>
           <ul class="cmp-list cmp-no">
-            <li>No voice at all</li>
-            <li>Characters only ever seen from the side</li>
-            <li>One long shot, no cuts</li>
-            <li>New characters, not the ones from episodes 1 to 5</li>
+            <li>No voice</li>
+            <li>Side view only</li>
+            <li>One shot, no cuts</li>
+            <li>New characters</li>
           </ul>
         </figure>
         <figure class="cmp-side cmp-ours">
           <p class="cmp-who">With the Series Skill</p>
           <div class="cmp-screen"><video src="assets/compare/skill_day23.mp4" poster="assets/compare/skill_day23.jpg" playsinline preload="none" controls aria-label="The opening of Day 23 episode 6, with sound"></video></div>
-          <figcaption><b>Episode 6 of Day 23</b>, a 3-minute episode.</figcaption>
           <ul class="cmp-list cmp-yes">
-            <li>Narrated, with voiced characters</li>
-            <li>The same characters and places as episodes 1 to 5</li>
-            <li>Shots that cut and move with the story</li>
-            <li>Opens on episode 5's vote and ends on a new one</li>
+            <li>Narrated and voiced</li>
+            <li>Same cast as eps 1 to 5</li>
+            <li>Shots that cut and move</li>
+            <li>Opens on last vote</li>
           </ul>
         </figure>
       </div>
     </div>
 
-    <details class="cmp-how rv">
-      <summary>How we ran the test</summary>
-      <p>On 5 November 2026 we asked plain Claude Code (the same model, Claude Opus) for the scene in an empty folder, with no skill and no voice service, and allowed it an hour. It finished on its own in 12 minutes. It could still read our computer's own short notes, so it had a little more help than a fresh install would. The plain video is shown whole. Ours is a 15-second cut from the posted episode.</p>
-      <p>What we typed for Day 23: <q>The first 15 seconds of an episode of my zombie survival series Day 23. A boy, a girl and their dog push off from a wooden creek house in a small rowboat at dawn while zombies stumble out of the house behind them. Open with a hook card, show a DAY 23 &middot; 8:08 AM corner label and last episode's vote result, add captions. Make it look good enough to post.</q></p>
-    </details>
-  </section>
-
-  <!-- 3. the work itself -->
-  <section class="watch" id="watch" aria-labelledby="watch-h">
-    <div class="watch-head">
-      <h2 id="watch-h" class="statement-sm rv">Where it started: our fan series.</h2>
-      <p class="lead rv">Your Trainer Arc is free to watch. Every part ends on a cliffhanger and a vote, and the comments decide what happens next.</p>
+    <div class="byyou-wrap rv" id="made-by-you">
+      <h3>Made by you</h3>
+      <ul class="byyou">
+        <li>
+          <a href="https://www.instagram.com/ladiesnightsglist/reel/DfU2ZbOPPEE/">
+            <img src="assets/madeby/ladiesnight.jpg" width="300" height="533" loading="lazy" alt="A cartoon rooftop bar at night, from the Ladies Night series, episode 1">
+            <span class="by-txt"><span class="by-who">@ladiesnightsglist</span><span class="by-what">A nightlife page in Singapore. A drink, no name. Who sent it?</span><span class="by-views"><b>1,991</b> views on episode 1</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/scrapandrollmma/reel/DfSuLPlSQUu/">
+            <img src="assets/madeby/scrapandroll.jpg" width="300" height="533" loading="lazy" alt="A cartoon fighter kneeling in the cage after losing, captioned You lose">
+            <span class="by-txt"><span class="by-who">@scrapandrollmma</span><span class="by-what">An MMA news page. 30 days to make it, then one shot at the league.</span><span class="by-views"><b>4,649</b> views on two episodes</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/onewayout.daily/reel/DfR6Aljs0lb/">
+            <img src="assets/madeby/onewayout.jpg" width="300" height="533" loading="lazy" alt="A cartoon prison guard with a lantern on a wooden lookout at night, from One Way Out">
+            <span class="by-txt"><span class="by-who">@onewayout.daily</span><span class="by-what">A brand-new escape-riddle page. A new death-trap every day.</span><span class="by-views"><b>3,238</b> views on three episodes</span></span>
+          </a>
+        </li>
+      </ul>
+      <p class="fine">Pages that started their own series with the skill, shown with each creator's OK.</p>
     </div>
-    <figure class="device rv">
-      <div class="device-frame"><div class="device-screen">
-        <video id="reel" src="assets/yta/montage.mp4" poster="assets/yta/montage_poster.jpg" muted loop playsinline preload="metadata" controls aria-label="Highlights from Parts 1 to 6 of Your Trainer Arc, without sound"></video>
-      </div></div>
-      <figcaption>Parts 1 to 6, in 18 seconds.</figcaption>
-    </figure>
-    <ol class="reel-row" aria-label="Parts 1 to 20 of Your Trainer Arc">
-      <li><a href="https://youtube.com/shorts/gtaL6tqougE"><img src="assets/yta/cover_p1.jpg" width="432" height="768" loading="lazy" alt="Part 1 cover: No Pokémon. No Poké Balls."><span><b>Part 1</b></span></a></li>
-      <li><a href="https://youtube.com/shorts/ZtN7Vpp41gI"><img src="assets/yta/cover_p2.jpg" width="432" height="768" loading="lazy" alt="Part 2 cover: 23 seconds to free it."><span><b>Part 2</b></span></a></li>
-      <li><a href="https://youtube.com/shorts/cP_c-swfRIc"><img src="assets/yta/cover_p3.jpg" width="432" height="768" loading="lazy" alt="Part 3 cover: It fired everything."><span><b>Part 3</b></span></a></li>
-      <li><a href="https://youtube.com/shorts/3qeuwRZTZ5U"><img src="assets/yta/cover_p4.jpg" width="432" height="768" loading="lazy" alt="Part 4 cover: Who was waiting inside?"><span><b>Part 4</b></span></a></li>
-      <li><a href="https://youtube.com/shorts/NoYyJjhd0Z4"><img src="assets/yta/cover_p5.jpg" width="432" height="768" loading="lazy" alt="Part 5 cover: Which one is yours?"><span><b>Part 5</b></span></a></li>
-      <li><a href="https://youtube.com/shorts/NE2itZXlHsI"><img src="assets/yta/cover_p6.jpg" width="432" height="768" loading="lazy" alt="Part 6 cover: How did he know?"><span><b>Part 6</b></span></a></li>
-      <li><a href="https://youtube.com/shorts/clw81dJMsaw"><img src="assets/yta/cover_p7.jpg" width="432" height="768" loading="lazy" alt="Part 7 cover: Make him talk."><span><b>Part 7</b></span></a></li>
-      <li><a href="https://youtube.com/shorts/qzHevKpGcFw"><img src="assets/yta/cover_p8.jpg" width="432" height="768" loading="lazy" alt="Part 8 cover: 8 badges. 1 big problem."><span><b>Part 8</b></span></a></li>
-      <li><a href="https://youtube.com/shorts/DCs7PqcAOAY"><img src="assets/yta/cover_p9.jpg" width="432" height="768" loading="lazy" alt="Part 9 cover: First catch. It fought back."><span><b>Part 9</b></span></a></li>
-      <li><a href="https://youtube.com/shorts/oTN2Ooqzg9s"><img src="assets/yta/cover_p10.jpg" width="432" height="768" loading="lazy" alt="Part 10 cover: Poisoned. Still won."><span><b>Part 10</b></span></a></li>
-      <li><a href="https://youtube.com/shorts/DHh36ngw2Dc"><img src="assets/yta/cover_p11.jpg" width="432" height="768" loading="lazy" alt="Part 11 cover: Three balls. Zero caught."><span><b>Part 11</b></span></a></li>
-      <li><a href="https://youtube.com/shorts/ZDFiPE47QLM"><img src="assets/yta/cover_p12.jpg" width="432" height="768" loading="lazy" alt="Part 12 cover: It never sleeps."><span><b>Part 12</b></span></a></li>
-      <li><a href="https://youtube.com/shorts/OBD03anaiNA"><img src="assets/yta/cover_p13.jpg" width="432" height="768" loading="lazy" alt="Part 13 cover: The bigger they are..."><span><b>Part 13</b></span></a></li>
-      <li><a href="https://youtube.com/shorts/Dx58-thsl2c"><img src="assets/yta/cover_p14.jpg" width="432" height="768" loading="lazy" alt="Part 14 cover: Level ten. Then him."><span><b>Part 14</b></span></a></li>
-      <li><a href="https://youtube.com/shorts/TcntIXxnTV0"><img src="assets/yta/cover_p15.jpg" width="432" height="768" loading="lazy" alt="Part 15 cover: He took off his hat."><span><b>Part 15</b></span></a></li>
-      <li><a href="https://youtube.com/shorts/fd8ElpAAWdA"><img src="assets/yta/cover_p16.jpg" width="432" height="768" loading="lazy" alt="Part 16 cover: Something is burning."><span><b>Part 16</b></span></a></li>
-      <li><a href="https://youtube.com/shorts/BGiayYBDGrs"><img src="assets/yta/cover_p17.jpg" width="432" height="768" loading="lazy" alt="Part 17 cover: The net at the foot of Mt. Moon, burning."><span><b>Part 17</b></span></a></li>
-      <li><a href="https://youtube.com/shorts/_m5h_NqDs70"><img src="assets/yta/cover_p18.jpg" width="432" height="768" loading="lazy" alt="Part 18 cover: It's evolving."><span><b>Part 18</b></span></a></li>
-      <li><a href="https://youtube.com/shorts/k7-w1EXDE4A"><img src="assets/yta/cover_p19.jpg" width="432" height="768" loading="lazy" alt="Part 19 cover: Into the dark."><span><b>Part 19</b></span></a></li>
-      <li><a href="https://youtube.com/shorts/t1FBPWBT-9c"><img src="assets/yta/cover_p20.jpg" width="432" height="768" loading="lazy" alt="Part 20 cover: The moon crater inside Mt. Moon."><span><b>Part 20</b></span></a></li>
-    </ol>
-    <p class="fine rv reel-note">Tap a cover to watch it on YouTube.</p>
   </section>
 
-  <!-- 4. the product: the skill running -->
-
-  <section class="run" id="how" aria-labelledby="run-h">
-    <h2 id="run-h" class="statement-sm rv">One idea in. A finished episode out.</h2>
-    <p class="lead rv">The skill runs every step. It stops three times for your OK.</p>
-    <figure class="term rv" id="term">
-      <div class="term-bar"><i></i><i></i><i></i><span>arc-lab-series</span></div>
-      <div class="term-body" aria-hidden="true">
-        <p class="t-cmd"><span class="t-p">&gt;</span> <span class="t-typed">You wake up 23 days after the world ended. A stray dog knows the way out. Viewers vote every episode.</span></p>
-        <p class="t-ln" data-n="0"><span class="t-ok">✓</span> Series bible <em>4 rules of the world, 4 mysteries, 4 planted clues</em></p>
-        <p class="t-ln t-you" data-n="1"><span class="t-ok">✓</span> Episode 1 script <em>38 seconds, a cliffhanger and a three-way vote</em> <b>approved by you</b></p>
-        <p class="t-ln" data-n="2"><span class="t-ok">✓</span> Voices <em>the narrator, every word checked against the script</em></p>
-        <p class="t-ln t-you" data-n="3"><span class="t-ok">✓</span> The look <em>the patient, the dog and the dead, drawn in code</em> <b>approved by you</b></p>
-        <p class="t-ln" data-n="4"><span class="t-ok">✓</span> Build <em>every shot, split across parallel agents</em></p>
-        <p class="t-ln" data-n="5"><span class="t-ok">✓</span> Sound <em>effects and ambience, mixed for Shorts and Reels</em></p>
-        <p class="t-ln t-you" data-n="6"><span class="t-ok">✓</span> Frame check <em>every frame reviewed, 7 fixes, then the full render</em> <b>approved by you</b></p>
-        <p class="t-ln t-done" data-n="7"><span class="t-ok">▶</span> Episode 1 ready <em>video, 3 cover options, captions and the pinned vote comment</em></p>
-      </div>
-      <p class="sr">A run of the skill: you type an idea, then the skill builds the series bible, the script (you approve), the voices, the look (you approve), the shots, the sound and a frame check (you approve), and hands you a finished episode with its posting pack.</p>
-      <figcaption>An illustration of one run. The next episode is written from your audience's votes.</figcaption>
-    </figure>
-    <p class="try-link rv"><a class="pill pill-line" href="try.html">Try it with your own idea</a></p>
-  </section>
-
-
-  <!-- what it really takes: time, cost, what you need (audit fix) -->
-  <section class="honest" id="need" aria-labelledby="need-h">
-    <h2 id="need-h" class="statement-sm rv">What it really takes.</h2>
-    <p class="lead rv">Everything it needs from you, before you buy.</p>
-    <dl class="honest-grid rv">
-      <div><dt>A computer</dt><dd>Windows 10/11 or macOS 13+, about 2 GB free. No graphics card needed.</dd></div>
-      <div><dt>Claude</dt><dd>Claude Code with a paid Claude plan (Pro or Max) or an API key. With a key, usage adds up, so set a spending limit.</dd></div>
-      <div><dt>Voices</dt><dd>Nothing extra: a free voice runs on your computer (a one-time download of about 350 MB). Or use your own ElevenLabs account (paid if you publish commercially) or another voice service you have a key for.</dd></div>
-      <div><dt>Your time</dt><dd>About 10 minutes to set up (<a href="start.html">guide</a>). Then a few hours of the skill working per episode, mostly without you. Your part: the idea and three approvals.</dd></div>
-      <div><dt>No promised views</dt><dd>No one can honestly promise a hit. We show our real numbers instead.</dd></div>
-      <div><dt>It isn't a Pokémon kit</dt><dd>Your Trainer Arc is our fan series. The skill ships with original characters only.</dd></div>
-    </dl>
-  </section>
-
-  <!-- 7. pricing -->
-  <section class="tiers-sec" id="pricing" aria-labelledby="tiers-h">
-    <h2 id="tiers-h" class="statement-sm rv">Pricing.</h2>
-    <p class="lead rv">Pay once, keep it, and get every v1 update free.</p>
-    <div class="tiers">
-      <article class="tier tier-main rv">
-        <p class="tier-tag">Pay once</p>
-        <h3>Series Skill</h3>
-        <p class="tier-for">The skill and engine to make your own voted series.</p>
-        <p class="price" data-show="public" hidden><b>$24</b><span>one-time</span></p>
-        <ul><li>The skill and its engine: characters, sets, camera and captions drawn in code, plus an original score and a built-in sound library</li><li>An original character kit and the story templates</li><li>Two finished example episodes: Day 23 episode 1, and "Six-Twelve" from the Trainer Arc style pack</li><li>Setup and directing lessons</li><li>Every v1 update, and help on our Discord</li></ul>
-        <a class="pill" href="#pricing" data-buy="public" data-place="pricing" data-show="public" hidden>Get the Series Skill<span class="pill-ic" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+  <!-- 5. pricing, with everything it needs from you beside it -->
+  <section class="sec price-sec" id="pricing" aria-labelledby="tiers-h">
+    <div class="sec-head">
+      <p class="sec-tag">Pricing</p>
+      <h2 id="tiers-h">Pay once. Keep it. Every v1 update free.</h2>
+    </div>
+    <div class="price-grid">
+      <article class="tier rv">
+        <div class="tier-top">
+          <h3>Series Skill</h3>
+          <p class="price" data-show="public" hidden><b>$24</b><span>one-time</span></p>
+        </div>
+        <ul class="ticks">
+          <li>The skill and its engine: characters, sets, camera and captions drawn in code, with an original score and a sound library</li>
+          <li>An original character kit and the story templates</li>
+          <li>Two finished example episodes: Day 23 episode 1, and "Six-Twelve" from the Trainer Arc style pack</li>
+          <li>Setup and directing lessons</li>
+          <li>Every v1 update, and help on our Discord</li>
+        </ul>
+        <a class="pill pill-wide" href="#pricing" data-buy="public" data-place="pricing" data-show="public" hidden>Get the Series Skill<span class="pill-ic" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
         <p class="not-ready" data-show="public" hidden>Not ready yet? <a href="#join" data-join data-place="not-ready">Get the free playbook by email</a> and decide later.</p>
+        <p class="tier-local" hidden>Local price at checkout, tax included: ₹999 in India, €22 in Europe.</p>
       </article>
+
+      <div class="need rv" id="need">
+        <h3>What it needs from you</h3>
+        <dl>
+          <div><dt>A computer</dt><dd>Windows 10/11 or macOS 13+, about 2 GB free. No graphics card.</dd></div>
+          <div><dt>Claude Code</dt><dd>With a paid Claude plan (Pro or Max), or an API key with a spending limit.</dd></div>
+          <div><dt>Voices</dt><dd>Free: a voice that runs on your computer. Or your own ElevenLabs account.</dd></div>
+          <div><dt>Your time</dt><dd>10 minutes to set up (<a href="start.html">guide</a>). Then the idea and three approvals per episode.</dd></div>
+        </dl>
+        <p class="need-honest">No one can honestly promise you views. We show our real numbers instead.</p>
+      </div>
     </div>
     <p class="wall-strip" data-wall-strip hidden><span data-wall-names></span> are on our <a href="wall.html">founding wall</a>.</p>
     <ul class="trust rv" aria-label="How buying works">
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg><span><b>Secure checkout by Polar</b>Our shop handles the payment (card, or UPI in India), the receipt and any sales tax. We never see your card details.</span></li>
-      <li data-show="public" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4.5h-4.5"/></svg><span><b>It works, or your money back</b>Can't get it running on a computer that meets <a href="#need">what you'll need</a>? Email us within 14 days. We'll fix it with you, or refund you in full.</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg><span><b>Secure checkout by Polar</b>Card, or UPI in India. Polar handles the receipt and any sales tax. We never see your card.</span></li>
+      <li data-show="public" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4.5h-4.5"/></svg><span><b>It works, or your money back</b>Can't get it running on a computer that meets <a href="#need">what it needs</a>? Email us within 14 days. We'll fix it with you, or refund you in full.</span></li>
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11M7.5 10l4.5 4.5 4.5-4.5M4.5 19.5h15"/></svg><span><b>Instant access</b>The download, the private repo and Discord help arrive the moment you pay. <a href="start.html">See the setup guide</a>.</span></li>
     </ul>
-    <p class="fine reviews-note rv">Local price at checkout, tax included: ₹999 in India, €22 in Europe. Questions? Email contact@arclabstudios.com or ask in our <a href="https://discord.gg/zkgKehuG62">Discord</a>.</p>
   </section>
 
-  <!-- lessons: coming soon, no prices until they open -->
-  <section class="lessons-sec" id="lessons" aria-labelledby="lessons-h">
-    <h2 id="lessons-h" class="statement-sm rv">Learn how we make it.</h2>
-    <p class="lead rv">Lessons from Arc Lab for anyone making content with Claude, with or without the Series Skill.</p>
-    <div class="lessons rv">
-      <article class="lesson-card">
-        <p class="lesson-when">Coming soon</p>
-        <h3>Starter course: Make content with Claude</h3>
-        <p>Eight short lessons, from your first prompt to a series that grows: Claude basics, setting up Claude Code, finding an idea people come back for, scripting an episode that ends on a vote, characters and voices, making the episode, covers and posting, and growing it with votes and DMs.</p>
-      </article>
-      <article class="lesson-card">
-        <p class="lesson-when">Opens 30 November</p>
-        <h3>Arc Lab Weekly</h3>
-        <p>A new lesson every week: how a real episode was made, start to finish; new Claude features and how to use them; and growth teardowns with our real numbers, including what didn't work.</p>
-      </article>
+  <!-- 6. lessons -->
+  <section class="sec lessons-sec" id="lessons" aria-labelledby="lessons-h">
+    <div class="lessons-band rv">
+      <div class="lessons-copy">
+        <p class="sec-tag">Lessons</p>
+        <h2 id="lessons-h">Learn how we make it.</h2>
+        <p>For anyone making content with Claude, with or without the skill. A starter course of eight short lessons, and <b>Arc Lab Weekly</b> from 30 November: how a real episode was made, new Claude features, and growth teardowns with our real numbers.</p>
+      </div>
+      <div class="lessons-cta"><a class="pill" href="lessons.html#lesson-1">Read Lesson 1 free</a><a class="pill pill-line" href="#join" data-join data-place="lessons">Tell me when lessons open</a></div>
     </div>
-    <div class="lessons-cta rv"><a class="pill" href="#join" data-join data-place="lessons">Tell me when lessons open<span class="pill-ic" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="pill pill-line" href="lessons.html#lesson-1">Read Lesson 1 free</a></div>
-    <p class="fine rv">Free to join the list, and you get the Vote Loop Playbook today. <a href="lessons.html">See the full lesson plan</a>.</p>
   </section>
 
-  <!-- 6. the offer: what joining gets you -->
+  <!-- 7. questions -->
+  <section class="sec faq-sec" id="faq" aria-labelledby="faq-h">
+    <div class="faq-grid">
+      <div class="sec-head">
+        <p class="sec-tag">Questions</p>
+        <h2 id="faq-h">Before you buy.</h2>
+        <p class="lead">Anything else? Email contact@arclabstudios.com or ask in our <a href="https://discord.gg/zkgKehuG62">Discord</a>.</p>
+      </div>
+      <div class="faq">
+        <details><summary>Do I need to know how to code?</summary><p>No. The skill writes and runs the code. You make the creative calls and approve three times per episode.</p></details>
+        <details><summary>Is this AI video?</summary><p>No. Our rendering code draws every frame: characters, sets, camera and lighting. No AI model makes the pictures. The narration uses the free voice on your computer, or stock voices from your own ElevenLabs account, with no voice cloning.</p></details>
+        <details><summary>Can I use it without a paid Claude plan?</summary><p>Yes: instead of a paid Claude plan (Pro or Max), you can use a pay-as-you-go Claude API key. An episode takes a few hours of the skill working, so the usage adds up, and we haven't measured what one episode costs: set a spending limit in your API account and check your usage after your first episode. We only list setups we know work: for the Series Skill, other AI apps and free AI services aren't supported. No Claude Code at all? Start with the free playbook.</p></details>
+        <details><summary>Do I need ElevenLabs?</summary><p>No. Since version 1.1 the skill comes with a free voice that runs on your own computer: no key, no cost, a one-time download of about 350 MB. You can still use ElevenLabs on your own key (a paid plan if you'll publish commercially), or another voice service you already pay for. Music and sound effects never need a voice service.</p></details>
+        <details><summary>How long does an episode take?</summary><p>Most of the time is the skill working: a few hours for a 30 to 40 second episode, mostly without you. Your part is the idea and three approvals.</p></details>
+        <details><summary>How do I get it after paying?</summary><p>Straight away. Polar emails your receipt, and your order page has the download, an invite to the private GitHub repo and the Discord link for help. Then the <a href="start.html">setup guide</a> takes about 10 minutes.</p></details>
+        <details><summary>Can I make money with what I make?</summary><p>Yes, the original episodes you make are yours. The skill itself can't be shared or resold.</p></details>
+        <details><summary>What if it doesn't work for me?</summary><p>Email us within 14 days of buying. We'll help you get it running, and if we can't, you get a full refund. Bought at the 40% early-access price? Your 14-day refund still applies. <a href="terms.html#refunds">The details</a>.</p></details>
+        <details><summary>Is there a local price where I live?</summary><p>Yes, in many places. Checkout picks it from where you are: for example ₹999 in India, R$79 in Brazil, €22 in Europe and £18 in the UK, tax included. Paying from India? You can pay by UPI or by card.</p></details>
+        <details><summary>Is it a Pokémon kit?</summary><p>No. Your Trainer Arc is our unofficial fan series, and it stays free to watch. The skill ships with original characters, sets and sounds only.</p></details>
+        <details><summary>What will my card statement say?</summary><p>Polar, our shop, is the seller of record, so the charge may show Polar's name rather than Arc Lab.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. the free playbook, then the close -->
   <section class="offer" id="join" aria-labelledby="join-h">
     <div class="offer-card rv">
-      <h2 id="join-h">The free Vote Loop Playbook.</h2>
-      <p class="offer-sub">How Your Trainer Arc got 11,786 votes in a day: the hook, the vote end card, the pinned comment and the posting rhythm. Type your email and it opens straight away; we email you a copy too.</p>
-      <div class="founding" id="founding" hidden>
-        <div class="fd-top"><p class="fd-h">Founding members: the first <b class="fd-cap"></b> on the list</p><p class="fd-left"></p></div>
-        <div class="fd-bar" aria-hidden="true"><i></i></div>
-        <p class="fd-perk"></p>
+      <div class="offer-copy">
+        <p class="sec-tag">Free</p>
+        <h2 id="join-h">The Vote Loop Playbook.</h2>
+        <p class="offer-sub">How Your Trainer Arc got 11,786 votes in a day: the hook, the vote end card, the pinned comment and the posting rhythm. Type your email and it opens straight away.</p>
       </div>
       <div class="offer-form">
-        <p class="live" data-live="offer" hidden></p>
+        <div class="founding" id="founding" hidden>
+          <div class="fd-top"><p class="fd-h">Founding members: the first <b class="fd-cap"></b> on the list</p><p class="fd-left"></p></div>
+          <div class="fd-bar" aria-hidden="true"><i></i></div>
+          <p class="fd-perk"></p>
+        </div>
         <div class="form-slot">
           <p class="form-wait"><a href="https://tally.so/r/Qoo5r1">Open the sign-up form</a></p>
         </div>
         <p class="fine">Just your email. No card, no payment. <a href="privacy.html">How we handle your data</a>.</p>
       </div>
+      <div class="pb-fan" aria-hidden="true"><img src="assets/yta/pb_hook.jpg" width="540" height="960" alt="" loading="lazy"><img src="assets/yta/pb_spectacle.jpg" width="540" height="960" alt="" loading="lazy"><img src="assets/yta/pb_credit.jpg" width="540" height="960" alt="" loading="lazy"></div>
     </div>
   </section>
 
-  <!-- 3a. tip the creator (PayPal worldwide, Razorpay in India); never next to a buy button -->
+  <section class="close" aria-labelledby="close-h">
+    <svg class="close-arc" viewBox="14 0 36 64" aria-hidden="true"><g transform="translate(-0.875 -1.75)"><path d="M45 53 V27 A12.5 12.5 0 0 0 20.75 22.72"/><circle cx="29.5" cy="47.2" r="9.6"/></g></svg>
+    <h2 id="close-h" class="rv">Make yours.</h2>
+    <a class="pill pill-xl rv" href="#pricing" data-buy="public" data-place="close" data-show="public" hidden>Get the Series Skill<span class="pill-ic" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    <p class="fine rv" data-show="public" hidden>$24, paid once. It works, or your money back.</p>
+  </section>
+
+  <!-- tips: never next to a buy button -->
   <section class="tip-strip" id="tip" aria-labelledby="tip-h">
     <div class="tip-in">
       <div class="tip-copy">
         <h2 id="tip-h">Enjoying the series? Tip the creator.</h2>
-        <p>Arc Lab is one small studio making Your Trainer Arc, Day 23 and the free playbook. Everything we post stays free. A tip helps us keep it that way.</p>
+        <p>Arc Lab is one small studio making Your Trainer Arc, Day 23 and the free playbook. Everything we post stays free. A tip is a gift, not a purchase: it doesn't change any vote.</p>
       </div>
       <div class="tip-go">
-        <a class="pill pill-line" href="https://paypal.me/arclabstudios" target="_blank" rel="noopener" data-umami-event="tip_paypal_home">Tip with PayPal</a>
-        <a class="pill pill-line" href="https://razorpay.me/@jashmehtaarclab" target="_blank" rel="noopener" data-umami-event="tip_razorpay_home">Tip in rupees (UPI)</a>
+        <a class="pill pill-line pill-sm" href="https://paypal.me/arclabstudios" target="_blank" rel="noopener" data-umami-event="tip_paypal_home">Tip with PayPal</a>
+        <a class="pill pill-line pill-sm" href="https://razorpay.me/@jashmehtaarclab" target="_blank" rel="noopener" data-umami-event="tip_razorpay_home">Tip in rupees (UPI)</a>
       </div>
-      <p class="tip-fine">A gift, not a purchase: it doesn't change any vote.</p>
     </div>
-  </section>
-
-  <!-- 9. questions -->
-  <!-- 9. questions -->
-  <section class="faq-sec" id="faq" aria-labelledby="faq-h">
-    <h2 id="faq-h" class="statement-sm rv">Questions.</h2>
-    <div class="faq rv">
-      <details><summary>Do I need to know how to code?</summary><p>No. The skill writes and runs the code. You make the creative calls and approve three times per episode.</p></details>
-      <details><summary>What do I need?</summary><p>A Windows or Mac computer, and Claude Code with a paid Claude plan or an API key. The voices can be free: one runs on your own computer. <a href="#need">What it really takes</a> has the details, and the <a href="start.html">setup guide</a> shows every step before you buy.</p></details>
-      <details><summary>Can I use it without a paid Claude plan?</summary><p>Yes: instead of a paid Claude plan (Pro or Max), you can use a pay-as-you-go Claude API key. An episode takes a few hours of the skill working, so the usage adds up, and we haven't measured what one episode costs: set a spending limit in your API account and check your usage after your first episode. We only list setups we know work: for the Series Skill, other AI apps and free AI services aren't supported. No Claude Code at all? Start with the free playbook.</p></details>
-      <details><summary>Do I need ElevenLabs?</summary><p>No. Since version 1.1 the skill comes with a free voice that runs on your own computer: no key, no cost, a one-time download of about 350 MB. You can still use ElevenLabs on your own key (a paid plan if you'll publish commercially), or another voice service you already pay for. Music and sound effects never need a voice service.</p></details>
-      <details><summary>Is this AI video?</summary><p>No. Our rendering code draws every frame: characters, sets, camera and lighting. No AI model makes the pictures. The narration uses the free voice on your computer, or stock voices from your own ElevenLabs account, with no voice cloning.</p></details>
-      <details><summary>How do I get it after paying?</summary><p>Straight away. Polar emails your receipt, and your order page has the download, an invite to the private GitHub repo and the Discord link for help. Then the <a href="start.html">setup guide</a> takes about 10 minutes.</p></details>
-      <details><summary>How long does an episode take?</summary><p>Most of the time is the skill working: a few hours for a 30 to 40 second episode, mostly without you. Your part is the idea and three approvals.</p></details>
-      <details><summary>Can I make money with what I make?</summary><p>Yes, the original episodes you make are yours. The skill itself can't be shared or resold.</p></details>
-      <details><summary>What if it doesn't work for me?</summary><p>Email us within 14 days of buying. We'll help you get it running, and if we can't, you get a full refund. Bought at the 40% early-access price? Your 14-day refund still applies. <a href="terms.html#refunds">The details</a>.</p></details>
-      <details><summary>Is there a local price where I live?</summary><p>Yes, in many places. Checkout picks it from where you are: for example ₹999 in India, R$79 in Brazil, €22 in Europe and £18 in the UK, tax included. Paying from India? You can pay by UPI or by card.</p></details>
-      <details><summary>What will my card statement say?</summary><p>Polar, our shop, is the seller of record, so the charge may show Polar's name rather than Arc Lab.</p></details>
-    </div>
-  </section>
-
-  <!-- 10. the close -->
-  <section class="close" aria-labelledby="close-h">
-    <h2 id="close-h" class="statement rv">Make yours.</h2>
-    <a class="pill pill-xl rv" href="#pricing" data-buy="public" data-place="close" data-show="public" hidden>Get the Series Skill<span class="pill-ic" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
-    <p class="fine rv" data-show="public" hidden>$24, paid once. It works or your money back.</p>
   </section>
 </main>
 
@@ -390,9 +410,14 @@
       <svg viewBox="14 0 36 64" width="12.4" height="22" aria-hidden="true"><g transform="translate(-0.875 -1.75)"><path d="M45 53 V27 A12.5 12.5 0 0 0 20.75 22.72" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/><circle cx="29.5" cy="47.2" r="9.6" class="mark-dot"/></g></svg>
       Arc Lab
     </a>
-    <nav aria-label="Footer"><a href="#join" data-join data-place="footer">Free playbook</a><a href="start.html">Setup guide</a><a href="https://discord.gg/zkgKehuG62">Get help (Discord)</a><a href="lessons.html">Lessons</a><a href="whats-new.html">What's new</a><a href="how-we-count.html">How we count</a><a href="https://www.youtube.com/@yourtrainerarc/shorts">Your Trainer Arc on YouTube</a><a href="https://www.instagram.com/yourtrainerarc/">Instagram</a><a href="support.html">Tip Arc Lab</a><a href="terms.html">Terms and refunds</a><a href="privacy.html">Privacy</a><a href="mailto:contact@arclabstudios.com">contact@arclabstudios.com</a></nav>
+    <div class="foot-cols">
+      <nav aria-label="The skill"><p>The skill</p><a href="#pricing">Pricing</a><a href="start.html">Setup guide</a><a href="whats-new.html">What's new</a><a href="try.html">Try your idea</a><a href="https://discord.gg/zkgKehuG62">Get help (Discord)</a></nav>
+      <nav aria-label="Learn"><p>Learn</p><a href="#join" data-join data-place="footer">Free playbook</a><a href="lessons.html">Lessons</a><a href="how-we-count.html">How we count</a></nav>
+      <nav aria-label="Watch"><p>Watch</p><a href="https://www.youtube.com/@yourtrainerarc/shorts">Your Trainer Arc on YouTube</a><a href="https://www.instagram.com/yourtrainerarc/">Instagram</a><a href="support.html">Tip Arc Lab</a></nav>
+      <nav aria-label="Legal"><p>Small print</p><a href="terms.html">Terms and refunds</a><a href="privacy.html">Privacy</a><a href="mailto:contact@arclabstudios.com">contact@arclabstudios.com</a></nav>
+    </div>
   </div>
-  <p class="legal">© 2026 Arc Lab. Your Trainer Arc is an unofficial, fan-made series and is free to watch. Pokémon © Nintendo / Creatures / GAME FREAK / The Pokémon Company. Arc Lab is not affiliated with or endorsed by them, and the Arc Lab Series Skill contains no Pokémon characters, art or sounds. View, viewer and follower counts are from our Instagram insights on 9 November 2026, for the last 30 days; poll counts are from 26 and 27 October.</p>
+  <p class="legal">© 2026 Arc Lab. Your Trainer Arc is an unofficial, fan-made series and is free to watch. Pokémon © Nintendo / Creatures / GAME FREAK / The Pokémon Company. Arc Lab is not affiliated with or endorsed by them, and the Arc Lab Series Skill contains no Pokémon characters, art or sounds. View, viewer and follower counts are from our Instagram insights on 16 November 2026, for the last 30 days; poll counts are from 26 and 27 October.</p>
 </footer>
 
 <a class="sticky-cta" href="#pricing" data-buy="public" data-place="sticky" data-show="public" hidden>Get the Series Skill <span>$24, works or money back</span></a>
@@ -406,7 +431,6 @@
     <li><b>Free today:</b> The Vote Loop Playbook</li>
     <li data-show="public" hidden><b>An email</b> when our new lessons open</li>
   </ul>
-  <p class="live" data-live="dialog" hidden></p>
   <div class="form-slot">
     <p class="form-wait"><a href="https://tally.so/r/Qoo5r1">Open the sign-up form</a></p>
   </div>
