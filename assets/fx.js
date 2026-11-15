@@ -15,6 +15,47 @@
   root.classList.add('fx');
   if (reduce) root.classList.add('fx-still');
 
+  // ---------- the price in the visitor's own currency ----------
+  // Polar's checkout picks the currency from where the buyer connects; we can't see that, so we read the device's time
+  // zone (no outside service, nothing sent anywhere) and show the matching Polar price. Prices as set in Polar on
+  // 16 Nov 2026 (India ₹1,499 and Brazil R$99 from 16 Nov); if they change in Polar, change them here too. ?cur=inr (etc.) previews one.
+  const PRICES = {
+    usd: { p: '$24', note: '' },
+    inr: { p: '₹1,499', note: 'Price for India, GST included. Pay by UPI or card.' },
+    eur: { p: '€22', note: 'Price for the euro area.' },
+    gbp: { p: '£18', note: 'Price for the UK.' },
+    cad: { p: 'C$33', note: 'Price for Canada.' },
+    aud: { p: 'A$34', note: 'Price for Australia.' },
+    brl: { p: 'R$99', note: 'Price for Brazil.' },
+    mxn: { p: 'MX$279', note: 'Price for Mexico.' },
+    idr: { p: 'Rp269,000', note: 'Price for Indonesia.' },
+    php: { p: '₱949', note: 'Price for the Philippines.' },
+  };
+  const curFor = (tz) => {
+    if (/^Asia\/(Kolkata|Calcutta)$/.test(tz)) return 'inr';
+    if (/^Europe\/(London|Belfast|Guernsey|Jersey|Isle_of_Man)$/.test(tz)) return 'gbp';
+    if (/^(Europe\/(Amsterdam|Andorra|Athens|Berlin|Bratislava|Brussels|Busingen|Dublin|Helsinki|Lisbon|Luxembourg|Madrid|Malta|Monaco|Paris|Riga|Rome|Ljubljana|San_Marino|Tallinn|Vatican|Vienna|Vilnius|Zagreb|Nicosia|Mariehamn)|Asia\/(Nicosia|Famagusta)|Atlantic\/(Canary|Madeira|Azores)|Africa\/Ceuta)$/.test(tz)) return 'eur';
+    if (/^America\/(Toronto|Montreal|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Moncton|Glace_Bay|Goose_Bay|Whitehorse|Dawson|Dawson_Creek|Fort_Nelson|Creston|Swift_Current|Iqaluit|Rankin_Inlet|Resolute|Cambridge_Bay|Inuvik|Yellowknife|Thunder_Bay|Nipigon|Rainy_River|Atikokan|Blanc-Sablon|Coral_Harbour)$|^Canada\//.test(tz)) return 'cad';
+    if (/^Australia\//.test(tz)) return 'aud';
+    if (/^America\/(Sao_Paulo|Bahia|Fortaleza|Recife|Maceio|Belem|Araguaina|Santarem|Manaus|Boa_Vista|Porto_Velho|Cuiaba|Campo_Grande|Rio_Branco|Eirunepe|Noronha)$|^Brazil\//.test(tz)) return 'brl';
+    if (/^America\/(Mexico_City|Cancun|Merida|Monterrey|Matamoros|Chihuahua|Ciudad_Juarez|Ojinaga|Mazatlan|Bahia_Banderas|Hermosillo|Tijuana)$|^Mexico\//.test(tz)) return 'mxn';
+    if (/^Asia\/(Jakarta|Pontianak|Makassar|Jayapura)$/.test(tz)) return 'idr';
+    if (/^Asia\/Manila$/.test(tz)) return 'php';
+    return 'usd';
+  };
+  let cur = 'usd';
+  try { cur = curFor(Intl.DateTimeFormat().resolvedOptions().timeZone || ''); } catch (e) { /* stays usd */ }
+  const asked = new URLSearchParams(location.search).get('cur');
+  if (asked && PRICES[asked]) cur = asked;
+  if (cur !== 'usd') {
+    root.dataset.cur = cur;
+    $$('[data-price]').forEach((el) => { el.textContent = PRICES[cur].p; });
+    $$('[data-price-note]').forEach((el) => {
+      el.textContent = `${PRICES[cur].note} Checkout confirms the final price for where you're connecting from.`;
+      el.hidden = false;
+    });
+  }
+
   // run fn once, the first time each element comes on screen
   const onView = (els, fn, margin = '0px 0px -10% 0px', threshold = 0.12) => {
     if (!els.length) return;

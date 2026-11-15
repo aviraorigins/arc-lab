@@ -975,3 +975,7 @@ input, textarea { caret-color: var(--gold); }
   .close-arc circle { transform: none; transition: none; }
   .bar.tuck { transform: none; }
 }
+
+/* the local price note under the price (fx.js fills it from the visitor's time zone) */
+.price-where { margin: 10px 0 0; color: var(--soft); font-size: .875rem; line-height: 1.45; }
+.price-where::before { content: ""; display: inline-block; width: 7px; height: 7px; margin: 0 8px 1px 0; border-radius: 50%; background: var(--v1); box-shadow: 0 0 0 3px rgba(47, 180, 90, .18); }

@@ -23,11 +23,11 @@
 <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/v2.css?v=7">
+<link rel="stylesheet" href="assets/v2.css?v=8">
 <script defer src="assets/links.js?v=1"></script>
 <script defer src="assets/site.js?v=20"></script>
 <script defer src="assets/wall.js?v=1"></script>
-<script defer src="assets/fx.js?v=2"></script>
+<script defer src="assets/fx.js?v=4"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://arclabstudios.com/#org","name":"Arc Lab","url":"https://arclabstudios.com/","email":"contact@arclabstudios.com","logo":"https://arclabstudios.com/assets/apple-touch-icon.png"},{"@type":"Product","name":"Arc Lab Series Skill","description":"A Claude Code skill that writes, voices and animates a short series from one idea, drawn in code, with an audience vote at the end of every episode.","brand":{"@id":"https://arclabstudios.com/#org"},"offers":{"@type":"Offer","price":"24.00","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://arclabstudios.com/#pricing","seller":{"@id":"https://arclabstudios.com/#org"}}}]}</script>
 </head>
 <body class="home">
@@ -61,7 +61,7 @@
       <p class="dm-perk" data-dm-playbook hidden><a href="#join" data-join data-place="dm-banner">Here for the free playbook? Get it here</a></p>
       <div class="hero-buy" data-show="public" hidden>
         <div class="hero-btns"><a class="pill pill-xl" href="#pricing" data-buy="public" data-place="hero">Get the Series Skill<span class="pill-ic" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="pill pill-xl pill-line" href="#join" data-join data-place="hero-free">Free playbook</a></div>
-        <p class="hb-note"><b>$24</b> once. It works, or your money back.</p>
+        <p class="hb-note"><b data-price>$24</b> once. It works, or your money back.</p>
       </div>
     </div>
 
@@ -290,8 +290,9 @@
       <article class="tier rv">
         <div class="tier-top">
           <h3>Series Skill</h3>
-          <p class="price" data-show="public" hidden><b>$24</b><span>one-time</span></p>
+          <p class="price" data-show="public" hidden><b data-price>$24</b><span>one-time</span></p>
         </div>
+        <p class="price-where" data-price-note hidden></p>
         <ul class="ticks">
           <li>The skill and its engine: characters, sets, camera and captions drawn in code, with an original score and a sound library</li>
           <li>An original character kit and the story templates</li>
@@ -301,7 +302,7 @@
         </ul>
         <a class="pill pill-wide" href="#pricing" data-buy="public" data-place="pricing" data-show="public" hidden>Get the Series Skill<span class="pill-ic" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
         <p class="not-ready" data-show="public" hidden>Not ready yet? <a href="#join" data-join data-place="not-ready">Get the free playbook by email</a> and decide later.</p>
-        <p class="tier-local" hidden>Local price at checkout, tax included: ₹999 in India, €22 in Europe.</p>
+        <p class="tier-local" hidden>Local price at checkout, tax included: ₹1,499 in India, €22 in Europe.</p>
       </article>
 
       <div class="need rv" id="need">
@@ -352,7 +353,7 @@
         <details><summary>How do I get it after paying?</summary><p>Straight away. Polar emails your receipt, and your order page has the download, an invite to the private GitHub repo and the Discord link for help. Then the <a href="start.html">setup guide</a> takes about 10 minutes.</p></details>
         <details><summary>Can I make money with what I make?</summary><p>Yes, the original episodes you make are yours. The skill itself can't be shared or resold.</p></details>
         <details><summary>What if it doesn't work for me?</summary><p>Email us within 14 days of buying. We'll help you get it running, and if we can't, you get a full refund. Bought at the 40% early-access price? Your 14-day refund still applies. <a href="terms.html#refunds">The details</a>.</p></details>
-        <details><summary>Is there a local price where I live?</summary><p>Yes, in many places. Checkout picks it from where you are: for example ₹999 in India, R$79 in Brazil, €22 in Europe and £18 in the UK, tax included. Paying from India? You can pay by UPI or by card.</p></details>
+        <details><summary>Is there a local price where I live?</summary><p>Yes, in many places. Checkout picks it from where you are: for example ₹1,499 in India (GST included), R$99 in Brazil, €22 in Europe and £18 in the UK. The price card above shows the one for your country. Paying from India? You can pay by UPI or by card.</p></details>
         <details><summary>Is it a Pokémon kit?</summary><p>No. Your Trainer Arc is our unofficial fan series, and it stays free to watch. The skill ships with original characters, sets and sounds only.</p></details>
         <details><summary>What will my card statement say?</summary><p>Polar, our shop, is the seller of record, so the charge may show Polar's name rather than Arc Lab.</p></details>
       </div>
@@ -386,7 +387,7 @@
     <svg class="close-arc" viewBox="14 0 36 64" aria-hidden="true"><g transform="translate(-0.875 -1.75)"><path d="M45 53 V27 A12.5 12.5 0 0 0 20.75 22.72"/><circle cx="29.5" cy="47.2" r="9.6"/></g></svg>
     <h2 id="close-h" class="rv">Make yours.</h2>
     <a class="pill pill-xl rv" href="#pricing" data-buy="public" data-place="close" data-show="public" hidden>Get the Series Skill<span class="pill-ic" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
-    <p class="fine rv" data-show="public" hidden>$24, paid once. It works, or your money back.</p>
+    <p class="fine rv" data-show="public" hidden><span data-price>$24</span>, paid once. It works, or your money back.</p>
   </section>
 
   <!-- tips: never next to a buy button -->
@@ -420,7 +421,7 @@
   <p class="legal">© 2026 Arc Lab. Your Trainer Arc is an unofficial, fan-made series and is free to watch. Pokémon © Nintendo / Creatures / GAME FREAK / The Pokémon Company. Arc Lab is not affiliated with or endorsed by them, and the Arc Lab Series Skill contains no Pokémon characters, art or sounds. View, viewer and follower counts are from our Instagram insights on 16 November 2026, for the last 30 days; poll counts are from 26 and 27 October.</p>
 </footer>
 
-<a class="sticky-cta" href="#pricing" data-buy="public" data-place="sticky" data-show="public" hidden>Get the Series Skill <span>$24, works or money back</span></a>
+<a class="sticky-cta" href="#pricing" data-buy="public" data-place="sticky" data-show="public" hidden>Get the Series Skill <span><span data-price>$24</span>, works or money back</span></a>
 
 <dialog class="join-dialog" id="join-dialog" aria-labelledby="jd-h">
   <div class="jd-head">
