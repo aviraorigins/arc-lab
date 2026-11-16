@@ -979,3 +979,7 @@ input, textarea { caret-color: var(--gold); }
 /* the local price note under the price (fx.js fills it from the visitor's time zone) */
 .price-where { margin: 10px 0 0; color: var(--soft); font-size: .875rem; line-height: 1.45; }
 .price-where::before { content: ""; display: inline-block; width: 7px; height: 7px; margin: 0 8px 1px 0; border-radius: 50%; background: var(--v1); box-shadow: 0 0 0 3px rgba(47, 180, 90, .18); }
+
+/* struck-through standard price shown before a cheaper local price (fx.js adds it) */
+s.was { color: var(--dim); text-decoration: line-through 2px var(--red); margin-right: .35em; font-weight: 500; white-space: nowrap; }
+.price s.was { margin-right: 0; font: 600 clamp(1.5rem, 2.4vw, 2rem)/1 var(--num); align-self: center; text-decoration-thickness: 3px; }

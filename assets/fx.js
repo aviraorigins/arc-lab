@@ -18,18 +18,19 @@
   // ---------- the price in the visitor's own currency ----------
   // Polar's checkout picks the currency from where the buyer connects; we can't see that, so we read the device's time
   // zone (no outside service, nothing sent anywhere) and show the matching Polar price. Prices as set in Polar on
-  // 16 Nov 2026 (India ₹1,499 and Brazil R$99 from 16 Nov); if they change in Polar, change them here too. ?cur=inr (etc.) previews one.
+  // 16 Nov 2026 (India ₹1,499 and Brazil R$99 from 16 Nov); if they change in Polar, change them here too.
+  // `was` = $24 converted at mid-Nov 2026 rates (₹85, R$5.6, MX$18, Rp17,300, ₱62.9), rounded down; only where the local price is 25%+ under $24. ?cur=inr (etc.) previews one.
   const PRICES = {
     usd: { p: '$24', note: '' },
-    inr: { p: '₹1,499', note: 'Price for India, GST included. Pay by UPI or card.' },
+    inr: { p: '₹1,499', was: '₹2,000', note: 'Price for India, GST included. Pay by UPI or card.' },
     eur: { p: '€22', note: 'Price for the euro area.' },
     gbp: { p: '£18', note: 'Price for the UK.' },
     cad: { p: 'C$33', note: 'Price for Canada.' },
     aud: { p: 'A$34', note: 'Price for Australia.' },
-    brl: { p: 'R$99', note: 'Price for Brazil.' },
-    mxn: { p: 'MX$279', note: 'Price for Mexico.' },
-    idr: { p: 'Rp269,000', note: 'Price for Indonesia.' },
-    php: { p: '₱949', note: 'Price for the Philippines.' },
+    brl: { p: 'R$99', was: 'R$130', note: 'Price for Brazil.' },
+    mxn: { p: 'MX$279', was: 'MX$430', note: 'Price for Mexico.' },
+    idr: { p: 'Rp269,000', was: 'Rp410,000', note: 'Price for Indonesia.' },
+    php: { p: '₱949', was: '₱1,500', note: 'Price for the Philippines.' },
   };
   const curFor = (tz) => {
     if (/^Asia\/(Kolkata|Calcutta)$/.test(tz)) return 'inr';
@@ -49,7 +50,19 @@
   if (asked && PRICES[asked]) cur = asked;
   if (cur !== 'usd') {
     root.dataset.cur = cur;
-    $$('[data-price]').forEach((el) => { el.textContent = PRICES[cur].p; });
+    $$('[data-price]').forEach((el) => {
+      el.textContent = PRICES[cur].p;
+      // where the local price is well under $24, show $24 in their currency struck through, just before it
+      // (rounded DOWN from the rate, so the gap is never overstated; skipped in the small sticky button)
+      if (PRICES[cur].was && !el.closest('.sticky-cta')) {
+        const s = document.createElement('s');
+        s.className = 'was';
+        s.textContent = PRICES[cur].was;
+        s.title = 'Our standard price, $24, in your currency';
+        s.setAttribute('aria-label', `Standard price ${PRICES[cur].was}`);
+        el.before(s);
+      }
+    });
     $$('[data-price-note]').forEach((el) => {
       el.textContent = `${PRICES[cur].note} Checkout confirms the final price for where you're connecting from.`;
       el.hidden = false;
