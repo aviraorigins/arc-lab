@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cloud.umami.is; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src https://gateway.umami.is; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<title>The Trainer Arc master prompt | Arc Lab</title>
+<meta name="description" content="Free from @yourtrainerarc: one line about your scene in, a 9-second anime-style opening out. Made by Claude with the Higgsfield MCP connector.">
+<link rel="canonical" href="https://arclabstudios.com/scene/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Arc Lab">
+<meta property="og:title" content="The Trainer Arc master prompt">
+<meta property="og:description" content="Free from @yourtrainerarc: one line about your scene in, a 9-second anime-style opening out. Made by Claude with the Higgsfield MCP connector.">
+<meta property="og:url" content="https://arclabstudios.com/scene/">
+<meta property="og:image" content="https://arclabstudios.com/scene/run/a.jpg">
+<meta property="og:image:alt" content="A cartoon boy on a station platform at midnight, made with the master prompt">
+<meta name="theme-color" content="#050506">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/v2.css?v=9">
+<link rel="stylesheet" href="../assets/scene.css?v=1">
+<script defer src="../assets/links.js?v=1"></script>
+<script defer src="../assets/scene.js?v=1"></script>
+<script defer src="../assets/fx.js?v=5"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the prompt</a>
+<header class="bar solid">
+  <a class="mark" href="../" aria-label="Arc Lab, home">
+    <svg viewBox="14 0 36 64" width="13.5" height="24" aria-hidden="true"><g transform="translate(-0.875 -1.75)"><path d="M45 53 V27 A12.5 12.5 0 0 0 20.75 22.72" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/><circle cx="29.5" cy="47.2" r="9.6" class="mark-dot"/></g></svg>
+    Arc Lab
+  </a>
+  <div class="bar-acts"><a class="bar-free" href="#prompt">The prompt</a></div>
+</header>
+
+<main id="main" class="doc doc-wide scene-page">
+  <p class="kicker-free">Free from @yourtrainerarc</p>
+  <h1>The Trainer Arc master prompt.</h1>
+  <p class="lede">Write one line about your scene. Claude makes the opening of your own anime-style series in our look: four frames, a narrator line and a 9-second video.</p>
+
+  <ol class="scene-steps">
+    <li>
+      <h2>Connect Higgsfield MCP to Claude</h2>
+      <p>The prompt runs in Claude through the Higgsfield MCP connector, which makes the pictures, the voice and the video.</p>
+      <div class="step-cta">
+        <a class="pill" href="https://higgsfield.ai/s/mcp-unlim-yourtrainerarc-SYoGoU" target="_blank" rel="noopener sponsored" data-umami-event="scene_higgsfield">Connect Higgsfield MCP</a>
+        <p class="disclose">Paid partnership with Higgsfield</p>
+        <!-- BLACK FRIDAY: remove this paragraph when Higgsfield's Black Friday offer ends -->
+        <p class="bf">Black Friday: up to 65% off, plus 3 days of free, unlimited access to top models through Higgsfield MCP for new users.</p>
+        <!-- /BLACK FRIDAY -->
+      </div>
+    </li>
+    <li>
+      <h2>Copy the prompt</h2>
+      <p>One tap copies all of it. The prompt is free; the pictures, voice and video use your Higgsfield credits.</p>
+      <div class="step-cta"><button type="button" class="pill" data-copy-prompt="step">Copy the prompt</button></div>
+    </li>
+    <li>
+      <h2>Paste it into Claude and fill in two lines</h2>
+      <ul class="fill">
+        <li><b>MY SCENE:</b> one line, like "I sprint to catch the last train out of the city at midnight"</li>
+        <li><b>ME:</b> how your hero looks, or attach a photo of yourself</li>
+      </ul>
+      <p>Then send it. Claude does the rest in one go.</p>
+    </li>
+  </ol>
+
+  <h2 id="prompt">The prompt</h2>
+  <div class="scene-prompt">
+    <pre><code id="master-prompt">TRAINER ARC MASTER PROMPT · free from @yourtrainerarc
+Works in Claude with the Higgsfield MCP connector connected.
+
+Make the opening of my own anime-style series, in the Your Trainer Arc look.
+
+MY SCENE: [one line, e.g. "I sprint to catch the last train out of the city at midnight"]
+ME: [how my hero looks, e.g. "a boy with messy brown hair in a navy hoodie", or attach a photo of yourself]
+
+Do all of this in one go, without asking me questions:
+
+1. STYLE. Import these three style frames with media_import_url, and use all three as image references in every frame you generate. They set the ART STYLE only, not the character:
+   https://arclabstudios.com/scene/style/1.jpg
+   https://arclabstudios.com/scene/style/2.jpg
+   https://arclabstudios.com/scene/style/3.jpg
+   Start every image prompt with:
+   "A new frame from the same cartoon series as the reference images, in exactly their art style: flat 2D vector cartoon, clean bold dark outlines, flat colour fills with soft simple shading, simple shapes, a big round head with small dot eyes and rosy cheeks. Match their line weight, colours and lighting. Not painterly, not glossy, not 3D. No text, no letters, no logos."
+
+2. FRAMES. Use generate_image_batch with model gpt_image_2_6, aspect 9:16, resolution 2k and quality high. Make four frames of MY SCENE, with the same hero in the same clothes in every frame:
+   a) THE REVEAL: from behind the hero, the place or the goal big and lit in front of them;
+   b) THE RUN: the hero moving fast through the scene, side-on;
+   c) THE CLOSE-UP: the hero's determined face, warm light on one side;
+   d) THE LEAP: the hero mid-air at the peak of the action.
+   If I attached a photo, give the hero my face shape, hair and clothes, drawn in this style.
+
+3. VOICE. Use generate_audio for one narrator line, 6 to 10 words in the second person (like "Midnight. One train left. And you're late.").
+
+4. ANIMATE. Use sandbox_exec to turn the four frames into a 1080x1920, 30 fps MP4 of about 9 s:
+   - about 2 s per frame, with a slow push-in on each;
+   - quick cuts with a white flash on the leap, and the last frame freezing for a beat;
+   - a HUD in the top-left: DAY 1, a time and a place that fit MY SCENE, in white bold capitals with a black outline;
+   - the narrator line split into short captions, a few words per shot, centred low in the frame.
+   When you upload a file from the sandbox to an upload_url, send the Content-Type and If-None-Match: * headers with the PUT.
+   Keep all text inside x 120-960 and y 270-1480.
+
+5. Reply with the four frames, the video link, and three ideas for my next scene.</code></pre>
+    <div class="copy-row"><button type="button" class="pill" data-copy-prompt="box">Copy the prompt</button><p class="small">The three style frames it links to live on this site, so Claude can fetch them.</p></div>
+  </div>
+
+  <h2 id="made">What it made</h2>
+  <p class="honest">A real run of this prompt through Higgsfield MCP: one line in, about 7 minutes, 11.40 credits. The line was "I sprint to catch the last train out of the city at midnight".</p>
+  <div class="scene-made">
+    <figure><img src="run/a.jpg" width="720" height="1273" loading="lazy" alt="From behind, a boy in a navy hoodie faces a lit train at a station at midnight"><figcaption>a) The reveal</figcaption></figure>
+    <figure><img src="run/b.jpg" width="720" height="1273" loading="lazy" alt="The boy runs side-on along the platform beside the train"><figcaption>b) The run</figcaption></figure>
+    <figure><img src="run/c.jpg" width="720" height="1273" loading="lazy" alt="Close-up of the boy's determined face, warm light on one side"><figcaption>c) The close-up</figcaption></figure>
+    <figure><img src="run/d.jpg" width="720" height="1273" loading="lazy" alt="The boy leaps through the air toward the train door"><figcaption>d) The leap</figcaption></figure>
+    <figure class="vid"><video src="run/opening.mp4" poster="run/a.jpg" width="720" height="1280" controls playsinline preload="none"></video><figcaption>The 9-second opening, with sound</figcaption></figure>
+  </div>
+
+  <div class="scene-more">
+    <p>Want a whole series that people vote on, episode after episode? <a href="../?utm_source=instagram&amp;utm_medium=dm&amp;utm_campaign=yta_scene#pricing" data-umami-event="scene_skill">See the Arc Lab Series Skill</a>.</p>
+  </div>
+</main>
+
+<footer class="scene-foot">
+  <span>© 2026 Arc Lab</span>
+  <nav aria-label="Small print"><a href="../terms.html">Terms</a><a href="../privacy.html">Privacy</a><a href="https://www.instagram.com/yourtrainerarc/">@yourtrainerarc</a></nav>
+</footer>
+</body>
+</html>
