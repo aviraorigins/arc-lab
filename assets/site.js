@@ -25,10 +25,10 @@ const CHECKOUT = {
   waitlist: 'https://buy.polar.sh/polar_cl_W72qfFpWLHVZDWIWxKQZL6HpGsBNHC5uV6ptT2r0EHQ',
   makingof: '',   // the $9 DIY Kit (Fri 6 Nov): paste its Polar checkout link here and its card becomes a buy button
 };
-// Black Friday (founder, 23 Nov 2026: one public sale, 30% off, Fri 27 to Mon 30 Nov IST). Polar code BLACKFRIDAY30 is
+// Black Friday (founder, 23 Nov 2026: one public sale, 30% off; started early on 23 Nov ~3:40 PM IST at the founder's ask, ends Mon 30 Nov 23:59 IST). Polar code BLACKFRIDAY30 is
 // live only between these times; during them every buy button uses its link and fx.js shows the sale price with the
 // normal price crossed out. Outside them nothing changes. ?sale=bf previews it.
-const SALE = { starts: '2026-11-26T18:30:00Z', ends: '2026-11-30T18:29:00Z',
+const SALE = { starts: '2026-11-23T10:10:30Z', ends: '2026-11-30T18:29:00Z',
   link: 'https://buy.polar.sh/polar_cl_yHQ5BjclBNrTgsVc6FsxI8WEXPW3zAeC8cUYv1K00Nm' };
 
 (() => {
