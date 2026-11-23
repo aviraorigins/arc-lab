@@ -44,11 +44,34 @@
     if (/^Asia\/Manila$/.test(tz)) return 'php';
     return 'usd';
   };
+  // Black Friday (site.js sets data-sale="bf" only between 27 Nov 00:00 and 30 Nov 23:59 IST): 30% off each price above
+  const SALE_P = { usd: '$16.80', inr: '₹1,049.30', eur: '€15.40', gbp: '£12.60', cad: 'C$23.10', aud: 'A$23.80',
+    brl: 'R$69.30', mxn: 'MX$195.30', idr: 'Rp188,300', php: '₱664.30' };
+  const SALE_ENDS = '2026-11-30T18:29:00Z';
   let cur = 'usd';
   try { cur = curFor(Intl.DateTimeFormat().resolvedOptions().timeZone || ''); } catch (e) { /* stays usd */ }
   const asked = new URLSearchParams(location.search).get('cur');
   if (asked && PRICES[asked]) cur = asked;
-  if (cur !== 'usd') {
+  if (root.dataset.sale === 'bf') {
+    if (cur !== 'usd') root.dataset.cur = cur;
+    $$('[data-price]').forEach((el) => {
+      el.textContent = SALE_P[cur];
+      if (el.closest('.sticky-cta')) return;
+      const s = document.createElement('s');
+      s.className = 'was';
+      s.textContent = PRICES[cur].p;
+      s.title = 'Our normal price';
+      s.setAttribute('aria-label', `Normal price ${PRICES[cur].p}`);
+      el.before(s);
+    });
+    const end = new Date(SALE_ENDS).toLocaleString(undefined, { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' });
+    $$('[data-sale-end]').forEach((el) => { el.textContent = `${end}, your time`; });
+    $$('[data-sale]').forEach((el) => { el.hidden = false; });
+    if (cur !== 'usd') $$('[data-price-note]').forEach((el) => {
+      el.textContent = `${PRICES[cur].note} Checkout confirms the final price for where you're connecting from.`;
+      el.hidden = false;
+    });
+  } else if (cur !== 'usd') {
     root.dataset.cur = cur;
     $$('[data-price]').forEach((el) => {
       el.textContent = PRICES[cur].p;
