@@ -597,6 +597,7 @@ b, strong { font-weight: 700; }
 .ls-done h3 { margin-top: 0; font-size: 1.25rem; }
 .ls-done p { margin-top: 8px; }
 .ls-outline { list-style: none; counter-reset: ls; padding: 0 !important; margin: 18px 0 0; display: grid; gap: 10px; }
+.ls-outline[start="9"] { counter-reset: ls 8; }
 .ls-outline li { counter-increment: ls; position: relative; margin: 0; padding: 16px 18px 16px 62px; border-radius: 16px; background: var(--panel); box-shadow: inset 0 0 0 1px var(--hair); max-width: none; }
 .ls-outline li::before { content: counter(ls); position: absolute; left: 18px; top: 15px; width: 28px; height: 28px; border-radius: 9px; display: grid; place-content: center; background: rgba(255, 216, 74, .14); color: var(--gold); font: 600 1rem/1 var(--num); }
 .ls-outline b { display: block; color: #fff; }
