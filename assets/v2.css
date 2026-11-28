@@ -347,6 +347,14 @@ b, strong { font-weight: 700; }
 .lessons-copy b { color: #fff; }
 .lessons-cta { display: flex; flex-wrap: wrap; gap: 10px; }
 @media (max-width: 860px) { .lessons-band { grid-template-columns: minmax(0, 1fr); align-items: start; } }
+/* the $5 Series Starter band, above pricing: quieter than the lessons band */
+.starter-sec { padding-bottom: 0; }
+.starter-band { align-items: center; }
+.starter-band .lessons-copy h2 { font-size: clamp(1.5rem, 2.6vw, 2rem); }
+.starter-cta { display: grid; gap: 12px; justify-items: start; max-width: 300px; }
+.starter-cta .fine { font-size: .8125rem; }
+.starter-code a { color: #fff; }
+@media (max-width: 860px) { .starter-cta { max-width: none; } }
 
 /* ---------- 7. questions ---------- */
 .faq-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 72px); align-items: start; }
@@ -612,6 +620,8 @@ b, strong { font-weight: 700; }
 .prompt { margin-top: 10px; }
 .prompt pre { white-space: pre-wrap; }
 .prompt .copy { margin-top: 10px; min-height: 40px; font-size: .875rem; }
+.pr-next { margin-top: 18px; color: var(--soft); }
+.pr-next a { color: #fff; }
 .ls-faq { margin: 14px 0 0; }
 .ls-join-end { margin-top: 48px; }
 .lessons-page .su { margin: 0; }

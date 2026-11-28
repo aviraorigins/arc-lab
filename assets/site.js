@@ -23,6 +23,10 @@ const FOUNDERS_PRICE_ENDS = '2026-11-04T01:00:00Z';   // when FOUNDING40 stops (
 const CHECKOUT = {
   public: 'https://buy.polar.sh/polar_cl_jbAcECVbqxzap3ZvJ99XsjXOGW1Ku7urjULQC0KKYJp',
   waitlist: 'https://buy.polar.sh/polar_cl_W72qfFpWLHVZDWIWxKQZL6HpGsBNHC5uV6ptT2r0EHQ',
+  // the $5 Series Starter (28 Nov 2026): its card (#starter) and the "use your code" line show only while this is filled in
+  starter: 'https://buy.polar.sh/polar_cl_oKkuZUE72rZPjO57BtqHvNy4Ac0eDGQxDlB6s2dbTHa',
+  // the skill with discount codes allowed, for Starter buyers' monthly code (STARTERDEC, then STARTERJAN...); not swapped for the sale link
+  'starter-code': 'https://buy.polar.sh/polar_cl_SaB7mQzmpJUb1uy5Skwd1d3D5NacnKuiNFAAp30iEDI',
   makingof: '',   // the $9 DIY Kit (Fri 6 Nov): paste its Polar checkout link here and its card becomes a buy button
 };
 // Black Friday (founder, 23 Nov 2026: one public sale, 30% off; started early on 23 Nov ~3:40 PM IST at the founder's ask, ends Mon 30 Nov 23:59 IST). Polar code BLACKFRIDAY30 is
