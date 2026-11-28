@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cloud.umami.is; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://gateway.umami.is https://docs.google.com; base-uri 'none'; form-action 'none'">
+<title>Free Series Prompt</title>
+<meta name="description" content="A free prompt that plans your own short story series and writes Part 1, ending on a vote. Copy it into an AI chat app, on your phone too.">
+<link rel="canonical" href="https://arclabstudios.com/prompt">
+<meta name="theme-color" content="#050506">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/v2.css?v=13">
+<script src="assets/prompt.js?v=1"></script>
+<script defer src="assets/links.js?v=1"></script>
+<script defer src="assets/fx.js?v=5"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the prompt</a>
+<header class="bar solid">
+  <a class="mark" href="./" aria-label="Arc Lab, home">
+    <svg viewBox="14 0 36 64" width="13.5" height="24" aria-hidden="true"><g transform="translate(-0.875 -1.75)"><path d="M45 53 V27 A12.5 12.5 0 0 0 20.75 22.72" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/><circle cx="29.5" cy="47.2" r="9.6" class="mark-dot"/></g></svg>
+    Arc Lab
+  </a>
+  <nav class="bar-nav" aria-label="Site"><a href="./#made">Watch</a><a href="./#how">How it works</a><a href="./#proof">Results</a><a href="./#pricing">Pricing</a><a href="lessons.html">Lessons</a></nav>
+  <div class="bar-acts"><a class="bar-free" href="vote-loop.html">Free playbook</a><a class="bar-cta" href="./#pricing">Get the skill</a></div>
+</header>
+
+<main id="main" class="doc lessons-page prompt-page">
+  <h1>Your free series prompt</h1>
+  <p class="lede">Paste it into an AI chat app, put your idea in the brackets, and you get a series plan and a Part 1 that ends on a vote. It works on your phone too.</p>
+
+  <div class="prompt" data-which="part1"><pre><code>You're my series showrunner. My idea: [YOUR IDEA IN ONE LINE].
+Make a short "you" story series for Reels/Shorts. Give me:
+1. A series name + the premise in 6 giant words for the first second.
+2. Me as the hero + 2 side characters, one trait each.
+3. Part 1: 14 short lines in second person ("You wake up…"). I'm in trouble from line 1, something new happens every few seconds, one smart move, one twist.
+4. A vote ending: 3 tempting choices, only one can happen.
+5. The cover: PART 1 + 2 words.
+Use only characters I own.</code></pre><button type="button" class="copy pill">Copy prompt</button></div>
+
+  <h2>Get the Part 2 prompt</h2>
+  <p>Once your viewers have voted, this one writes Part 2 from the winning choice.</p>
+  <section class="ls-join" aria-label="Get the Part 2 prompt">
+    <form class="su prompt-form" novalidate>
+      <div class="hj-row">
+        <label class="sr" for="pr-email">Your email</label>
+        <input id="pr-email" type="email" name="email" placeholder="you@email.com" autocomplete="email" required>
+        <button type="submit" class="pill">Show me Part 2</button>
+      </div>
+      <label class="su-tick" for="pr-ok"><input id="pr-ok" type="checkbox" required><span>Email me the bonus and one tip a week. Unsubscribe any time.</span></label>
+      <p class="hj-err su-err" aria-live="polite"></p>
+    </form>
+    <div class="pr-bonus" hidden tabindex="-1">
+      <h3>Here's your Part 2 prompt.</h3>
+      <p>Paste it into the same chat as your Part 1, and fill in the brackets.</p>
+      <div class="prompt" data-which="part2"><pre><code>Here's my Part 1: [PASTE IT]. The vote result: [WINNING CHOICE] won with [X]%.
+Write Part 2: open on the result in one line, show what the losing choices cost, then a new problem, one new mystery and a new 3-way vote. 14 short lines, second person, something new every few seconds.</code></pre><button type="button" class="copy pill">Copy Part 2 prompt</button></div>
+    </div>
+    <p class="fine">Just your email. No card. <a href="privacy.html">How we handle your data</a>.</p>
+  </section>
+
+  <h2>From words to a real episode</h2>
+  <p>The prompt writes the story. The Arc Lab Series Skill makes the whole episode on your computer: every scene drawn in code, then the voice, the sound and the vote.</p>
+  <p><a class="pill pill-line" href="./#how">See how the Series Skill works</a></p>
+</main>
+
+<div class="doc-foot">
+<footer class="foot doc-foot-wide">
+  <div class="foot-row">
+    <a class="mark" href="./" aria-label="Arc Lab, home">
+      <svg viewBox="14 0 36 64" width="12.4" height="22" aria-hidden="true"><g transform="translate(-0.875 -1.75)"><path d="M45 53 V27 A12.5 12.5 0 0 0 20.75 22.72" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/><circle cx="29.5" cy="47.2" r="9.6" class="mark-dot"/></g></svg>
+      Arc Lab
+    </a>
+    <div class="foot-cols">
+      <nav aria-label="The skill"><p>The skill</p><a href="./#pricing">Pricing</a><a href="start.html">Setup guide</a><a href="whats-new.html">What's new</a><a href="try.html">Try your idea</a><a href="https://discord.gg/zkgKehuG62">Get help (Discord)</a></nav>
+      <nav aria-label="Learn"><p>Learn</p><a href="vote-loop.html">Free playbook</a><a href="lessons.html">Lessons</a><a href="how-we-count.html">How we count</a></nav>
+      <nav aria-label="Watch"><p>Watch</p><a href="https://www.youtube.com/@yourtrainerarc/shorts">Your Trainer Arc on YouTube</a><a href="https://www.instagram.com/yourtrainerarc/">Instagram</a><a href="support.html">Tip Arc Lab</a></nav>
+      <nav aria-label="Small print"><p>Small print</p><a href="terms.html">Terms and refunds</a><a href="privacy.html">Privacy</a><a href="mailto:contact@arclabstudios.com">contact@arclabstudios.com</a></nav>
+    </div>
+  </div>
+  <p class="legal">© 2026 Arc Lab. Your Trainer Arc is an unofficial, fan-made series and is free to watch. Pokémon © Nintendo / Creatures / GAME FREAK / The Pokémon Company. Arc Lab is not affiliated with or endorsed by them, and the Arc Lab Series Skill contains no Pokémon characters, art or sounds.</p>
+</footer>
+</div>
+</body>
+</html>
