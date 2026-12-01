@@ -28,6 +28,9 @@ const CHECKOUT = {
   // the skill with discount codes allowed, for Starter buyers' monthly code (STARTERDEC, then STARTERJAN...); not swapped for the sale link
   'starter-code': 'https://buy.polar.sh/polar_cl_SaB7mQzmpJUb1uy5Skwd1d3D5NacnKuiNFAAp30iEDI',
   makingof: '',   // the $9 DIY Kit (Fri 6 Nov): paste its Polar checkout link here and its card becomes a buy button
+  // the course (opened 1 Dec 2026) and the Skill + Course bundle, both with FOUNDERS preset until 8 Dec 14:00 UTC
+  course: 'https://buy.polar.sh/polar_cl_Z9REUduc9SSzLt11l6YPCM78R99KFIDkEV17w18i2zp',
+  bundle: 'https://buy.polar.sh/polar_cl_bJA8rHp7FFNy4kJwKYfYpkvIaHofVKk7mrfa90YxGUI',
 };
 // Black Friday (founder, 23 Nov 2026: one public sale, 30% off; started early on 23 Nov ~3:40 PM IST at the founder's ask, ends Mon 30 Nov 23:59 IST). Polar code BLACKFRIDAY30 is
 // live only between these times; during them every buy button uses its link and fx.js shows the sale price with the
@@ -236,7 +239,7 @@ const SALE = { starts: '2026-11-23T10:10:30Z', ends: '2026-11-30T18:29:00Z',
 
   // the top bar turns to dark glass once the opening shot has scrolled a little
   const bar = document.querySelector('.bar');
-  const heroBtn = PHASE === 'public' ? document.querySelector('.hero-buy .pill') : document.querySelector('.hero-join .pill');
+  const heroBtn = PHASE === 'public' ? (document.querySelector('.st-hero .pill') || document.querySelector('.hero-buy .pill')) : document.querySelector('.hero-join .pill');
   const joinSec = document.getElementById('join');
   const sticky = [...document.querySelectorAll('.sticky-cta')].find(shows);
   // phones: the bar hides while the part it points to is on screen (the offer, or the prices once the shop is open)

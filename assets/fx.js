@@ -92,6 +92,23 @@
     });
   }
 
+  // ---------- the course and the bundle in the same currency (1 Dec 2026) ----------
+  // Founder: "keep regional pricing", and never mix currencies on one page. Read from Polar on 1 Dec 2026: course and
+  // bundle prices per currency, and the FOUNDERS code's fixed amount off in each (until 8 Dec 14:00 UTC). If a price
+  // changes in Polar, change it here too. [symbol, course, course with FOUNDERS, bundle, bundle with FOUNDERS, skill, off]
+  const REGION = {
+    usd: ['$', 79, 49, 89, 59, 24, 30], eur: ['€', 72, 45, 81, 54, 22, 27], gbp: ['£', 59, 37, 66, 44, 18, 22],
+    cad: ['C$', 112, 69, 125, 82, 33, 43], aud: ['A$', 112, 70, 125, 83, 34, 42], inr: ['₹', 4999, 3699, 5499, 4199, 1499, 1300],
+    brl: ['R$', 269, 165, 292, 188, 99, 104], mxn: ['MX$', 919, 579, 949, 609, 279, 340],
+    idr: ['Rp', 899000, 549000, 1149000, 799000, 269000, 350000], php: ['₱', 3149, 1949, 3299, 2099, 949, 1200],
+  };
+  if (cur !== 'usd' && REGION[cur]) {
+    const [sym, cr, cf, br, bf, sk, off] = REGION[cur];
+    const val = { 'c.r': cr, 'c.f': cf, 'b.r': br, 'b.f': bf, s: sk, off, 'two.r': cr + sk, 'two.f': cf + sk, save: cr + sk - br };
+    $$('[data-p]').forEach((el) => { const v = val[el.dataset.p]; if (v != null) el.textContent = sym + v.toLocaleString('en-US'); });
+    $$('[data-cur-line]').forEach((el) => { el.textContent = PRICES[cur].note.replace(/^Price for/, 'Prices for'); });
+  }
+
   // run fn once, the first time each element comes on screen
   const onView = (els, fn, margin = '0px 0px -10% 0px', threshold = 0.12) => {
     if (!els.length) return;
@@ -129,9 +146,9 @@
     walk(h);
     h.classList.add('split');
   };
-  const heroH = $('.hero h1');
+  const heroH = $('.pick h1') || $('.hero h1');
   if (heroH) { split(heroH); requestAnimationFrame(() => setTimeout(() => heroH.classList.add('on'), 60)); }
-  const heads = $$('.sec-head h2, .offer-copy h2, .lessons-copy h2, .cmp-copy h3, .doc > h1, .doc > h2, .byyou-wrap h3, .shelf-head h3');
+  const heads = $$('.hero .hero-h, .two-head h2, .sec-head h2,.offer-copy h2, .lessons-copy h2, .cmp-copy h3, .doc > h1, .doc > h2, .byyou-wrap h3, .shelf-head h3');
   heads.forEach((h) => split(h));
   const closeH = $('.close h2');
   if (closeH) split(closeH, true);
