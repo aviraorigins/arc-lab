@@ -13,10 +13,10 @@
 <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/v2.css?v=25">
+<link rel="stylesheet" href="assets/v2.css?v=26">
 <script defer src="assets/links.js?v=1"></script>
 <script defer src="assets/fx.js?v=8"></script>
-<script defer src="assets/course.js?v=5"></script>
+<script defer src="assets/course.js?v=6"></script>
 <script defer src="assets/cf.js?v=2"></script>
 </head>
 <body>
@@ -27,7 +27,7 @@
     Arc Lab
   </a>
   <nav class="bar-nav" aria-label="Site"><a href="./#made">Watch</a><a href="./#how">How it works</a><a href="./#proof">Results</a><a href="./#pricing">Pricing</a><a href="lessons.html">Lessons</a></nav>
-  <div class="bar-acts"><a class="bar-free" href="vote-loop.html">Free playbook</a><a class="bar-cta" href="./#pricing">Get the skill</a></div>
+  <div class="bar-acts"><a class="bar-free" href="vote-loop.html">Free playbook</a><a class="bar-cta" href="#price">Get the course</a></div>
 </header>
 
 <main id="main" class="doc course-page">
@@ -46,8 +46,8 @@
     <li><b>4½</b><span>minute video per lesson</span></li>
     <li><b>1</b><span>written guide per lesson, with a task and prompts</span></li>
   </ul>
-  <p class="cp-deal" data-has-link="course" hidden><span data-founders><s data-p="c.r">$79</s> <b data-p="c.f">$49</b> founders' price</span><span data-after hidden><b data-p="c.r">$79</b></span> · one-time payment · new lessons included · <a href="#price">or get it with the Series Skill</a></p>
-  <p class="fine cp-note">No coding. Works with or without the Arc Lab Series Skill. Already have the course? <a href="learn.html">Watch your lessons</a>.</p>
+  <p class="cp-deal" data-has-link="course" hidden><span data-founders><s data-p="b.r">$89</s> <b data-p="b.f">$59</b> founders' price</span><span data-after hidden><b data-p="b.r">$89</b></span> · one-time payment · <a href="#price">the Series Skill included</a></p>
+  <p class="fine cp-note">No coding. Comes with the Arc Lab Series Skill. Already have the course? <a href="learn.html">Watch your lessons</a>.</p>
 
 <!-- LB:START -->
   <!-- 2. the lesson browser (course/build_browser.py rebuilds it; assets from course/web_assets.py) -->
@@ -258,54 +258,40 @@
   <!-- 7. price (shows once course.js has the checkout link). Founders' price ends Tue 8 Dec 2026 14:00 UTC (Polar code FOUNDERS). -->
   <section class="cp-price" id="price" aria-labelledby="price-h" data-has-link="course" hidden>
     <h2 id="price-h">Price</h2>
-    <article class="tier">
+    <article class="tier tier-both cp-both cp-one">
+      <p class="tier-best">Series Skill included</p>
       <div class="tier-top">
         <h3>Make it, grow it</h3>
-        <p class="price"><span data-founders><s class="was" data-p="c.r">$79</s><b data-p="c.f">$49</b><span>founders' price</span></span><span data-after hidden><b data-p="c.r">$79</b><span>one-time</span></span></p>
+        <p class="price"><span data-founders><s class="was" data-p="b.r">$89</s><b data-p="b.f">$59</b><span>founders' price</span></span><span data-after hidden><b data-p="b.r">$89</b><span>one-time</span></span></p>
       </div>
-      <p class="sale-line" data-founders>Save <span data-p="off">$30</span> until Tuesday 8 December, 9:00 AM ET (6:00 AM PT, 14:00 UTC). Then it's <span data-p="c.r">$79</span>. It won't be extended.</p>
+      <p class="sale-line" data-founders>Save <span data-p="off">$30</span> until Tuesday 8 December, 9:00 AM ET (6:00 AM PT, 14:00 UTC). Then it's <span data-p="b.r">$89</span>. It won't be extended.</p>
+      <p class="cp-both-why">The lessons teach you why every choice works. The Series Skill does the production for you in Claude Code: you type one idea, it writes, voices, animates and checks the episode.</p>
       <ul class="ticks">
         <li><b>One-time payment.</b> No subscription, nothing to renew.</li>
         <li>All 17 lessons, in two parts, plus the Start here intro</li>
         <li><b>New lessons as we add them</b>, at no extra cost</li>
-        <li>A 4½-minute video and a written guide for every lesson</li>
-        <li>A "Do this now" task and copy-paste prompts in every guide</li>
+        <li>A 4½-minute video and a written guide for every lesson, with a task and copy-paste prompts</li>
         <li>Watch in your browser, and pick up where you stopped</li>
-        <li>Works with or without the Series Skill</li>
+        <li><b>The Series Skill</b> (<span data-p="s">$24</span> on its own): its engine, the private repo and every v1 update</li>
+        <li>One checkout. Everything arrives the moment you pay</li>
       </ul>
-      <a class="pill" href="#price" data-buy="course" data-place="course">Get the course</a>
-      <p class="fine cp-pay">Secure checkout by Polar. Polar handles the receipt and any sales tax. We never see your card.</p>
-    </article>
-    <article class="tier tier-both cp-both">
-      <p class="tier-best">Best value</p>
-      <div class="tier-top">
-        <h3>The course + the Series Skill</h3>
-        <p class="price"><span data-founders><s class="was" data-p="b.r">$89</s><b data-p="b.f">$59</b></span><span data-after hidden><s class="was" data-p="two.r">$103</s><b data-p="b.r">$89</b></span><span>one-time</span></p>
-      </div>
-      <p class="sale-line"><span data-founders><span data-p="save">$14</span> less than buying the two (<span data-p="two.f">$73</span>). Founders' price until Tue 8 Dec, 9:00 AM ET.</span><span data-after hidden><span data-p="save">$14</span> less than buying the two (<span data-p="two.r">$103</span>).</span></p>
-      <p class="cp-both-why">The course teaches you why every choice works. The skill does the production for you in Claude Code: you type one idea, it writes, voices, animates and checks the episode.</p>
-      <ul class="ticks">
-        <li><b>Everything above</b>, new lessons included</li>
-        <li><b>The Series Skill</b>, its engine, the private repo and every v1 update</li>
-        <li>One checkout. Both arrive the moment you pay</li>
-      </ul>
-      <a class="pill pill-wide" href="#price" data-buy="bundle" data-place="course-both">Get both</a>
-      <p class="fine cp-pay">The skill needs Claude Code with a paid plan or API key. <a href="index.html#need">What you need</a>.</p>
+      <a class="pill pill-wide" href="#price" data-buy="course" data-place="course">Get the course</a>
+      <p class="fine cp-pay">Secure checkout by Polar. We never see your card. The skill needs Claude Code with a paid plan or API key: <a href="index.html#need">what you need</a>. Only want the skill? <a href="index.html#pricing">It's on its own too</a>.</p>
     </article>  </section>
 
   <!-- 8. questions -->
   <h2 id="faq">Questions</h2>
   <div class="faq ls-faq">
-    <details><summary>Do I need the Series Skill?</summary><p>No. The course teaches you to make a series with Claude itself. If you have the Series Skill, it does some steps for you. Lesson 6 shows both ways.</p></details>
+    <details><summary>Is the Series Skill included?</summary><p>Yes. The course comes with the whole Series Skill. You can also make a series with Claude itself, without the skill: Lesson 6 shows both ways.</p></details>
     <details><summary>Do I need to know how to code?</summary><p>No. Lesson 2 sets up Claude Code with no coding. Claude asks before it changes anything, and you approve each step.</p></details>
     <details><summary>Do I need a paid Claude plan?</summary><p>Not to start. Ideas, pitches and scripts work in free Claude Chat. Making episodes with Claude Code, from lesson 2 on, needs a paid Claude plan or an API key with a spending limit. Plans change, so check Claude's own pricing page before you pay.</p></details>
     <details><summary>How do I get the lessons?</summary><p>You watch them in your browser at arclabstudios.com/learn. Sign in with Google, GitHub or your email (no password), and the first time, paste the course key from your Polar order page. After that, just sign in on your phone or computer, and it remembers where you stopped. All 17 lessons are there as soon as you buy.</p></details>
     <details><summary>Will it get me views or followers?</summary><p>No one can honestly promise that. The course shows what we do and our real numbers, with dates, including what didn't work.</p></details>
     <details><summary>Is it only for Instagram?</summary><p>Part 2 is about Instagram, because that's where we grow our pages. Part 1 works for any short vertical video, wherever you post it.</p></details>
     <details><summary>Which examples does it use?</summary><p>Your Trainer Arc, our fan series, is the case study in every lesson: its real parts, covers, votes and numbers, each with its date. Day 23, our original series, appears in a few lessons. The prompts work for any series you make.</p></details>
-    <details data-has-link="course" data-founders hidden><summary>How long does the founders' price last?</summary><p>For the first 7 days after the course opens, until Tuesday 8 December, 9:00 AM ET (6:00 AM PT, 14:00 UTC). Then it's <span data-p="c.r">$79</span>. It won't be extended.</p></details>
+    <details data-has-link="course" data-founders hidden><summary>How long does the founders' price last?</summary><p>For the first 7 days after the course opens, until Tuesday 8 December, 9:00 AM ET (6:00 AM PT, 14:00 UTC). Then it's <span data-p="b.r">$89</span>. It won't be extended.</p></details>
     <details><summary>Is it a subscription?</summary><p>No. It's a one-time payment. You keep access to all 17 lessons, and new lessons we add later are included at no extra cost.</p></details>
-    <details><summary>Can I get a refund?</summary><p>It works, or your money back. If the lessons won't play for you, email us within 14 days of buying. We'll fix it with you, or refund you in full. It doesn't cover changing your mind after watching, or how many views or followers your series gets.</p></details>
+    <details><summary>Can I get a refund?</summary><p>It works, or your money back. If the lessons won't play or the Series Skill won't run, email us within 14 days of buying. We'll fix it with you, or refund the whole course. It doesn't cover changing your mind after watching, or how many views or followers your series gets.</p></details>
   </div>
   <p class="fine cp-ask">Anything else? Email contact@arclabstudios.com or ask in our <a href="https://discord.gg/zkgKehuG62">Discord</a>.</p>
 </main>

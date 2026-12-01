@@ -23,9 +23,9 @@
 <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/v2.css?v=25">
+<link rel="stylesheet" href="assets/v2.css?v=26">
 <script defer src="assets/links.js?v=1"></script>
-<script defer src="assets/site.js?v=25"></script>
+<script defer src="assets/site.js?v=26"></script>
 <script defer src="assets/wall.js?v=1"></script>
 <script defer src="assets/fx.js?v=8"></script>
 <script defer src="assets/cf.js?v=2"></script>
@@ -42,12 +42,12 @@
   <nav class="bar-nav" aria-label="On this page">
     <a href="#feel">Course</a>
     <a href="#made">Series Skill</a>
-    <a href="#pick">Which one?</a>
+    <a href="#pick">What you get</a>
     <a href="#proof">Results</a>
     <a href="#pricing">Prices</a>
     <a href="#faq">Questions</a>
   </nav>
-  <div class="bar-acts"><a class="bar-free" href="#join" data-join data-place="bar">Free playbook</a><a class="bar-cta" href="#pricing" data-buy="bundle" data-place="bar" data-show="public" hidden>Get both</a></div>
+  <div class="bar-acts"><a class="bar-free" href="#join" data-join data-place="bar">Free playbook</a><a class="bar-cta" href="#pricing" data-buy="course" data-place="bar" data-show="public" hidden>Get the course</a></div>
 </header>
 
 <main id="main">
@@ -63,7 +63,7 @@
     <div class="st-hero-copy">
       <p class="st-from">From the studio behind Your Trainer Arc</p>
       <h1 id="pick-h">Make a series people vote on.</h1>
-      <p class="st-sub">Your Trainer Arc reached 5.1M views in 30 days, with every frame drawn in code. Our new course shows you how we make it, step by step.</p>
+      <p class="st-sub">Your Trainer Arc reached 5.1M views in 30 days, with every frame drawn in code. Our new course shows you how we make it, step by step, and comes with the Series Skill.</p>
       <div class="st-acts">
         <a class="pill pill-xl" href="#feel">See how it works</a>
         <div class="cf-timer pick-timer" data-launch="2026-12-01T14:00:00Z" data-ends="2026-12-08T14:00:00Z" aria-live="off">
@@ -163,41 +163,30 @@
     <p class="st-note">Part 2 adds a weekly routine to grow it: openings, recaps, your profile, messages and your numbers.</p>
   </section>
 
-  <!-- 5. why the course, why the skill, why both; prices show here for the first time -->
+  <!-- 5. the offer; prices show here for the first time. Founder, 1 Dec 2026 20:00: the course includes the Series Skill
+       (one product to upsell to, $59 founders / $89, the old bundle checkout); the skill alone stays at $24. -->
   <section class="st pick" id="pick" aria-labelledby="choose-h">
     <div class="st-head">
-      <h2 id="choose-h">Learn it, have Claude make it, or both.</h2>
-      <p>The course teaches you the craft. The Series Skill does the hours of production for you in Claude Code. Together, you know why every choice works and the skill does the work.</p>
+      <h2 id="choose-h">The course comes with the Series Skill.</h2>
+      <p>You learn why every choice works, and the skill does the hours of production for you in Claude Code. Only want the skill? It's on its own too.</p>
     </div>
-    <ol class="vote" aria-labelledby="choose-h">
-      <li class="vc vc-1">
-        <div class="vc-art" aria-hidden="true"><img src="assets/course/l04.webp" alt="" loading="lazy"><span class="vc-tag">17 video lessons</span></div>
-        <span class="vc-n" aria-hidden="true">1</span>
+    <ol class="vote vote-2" aria-labelledby="choose-h">
+      <li class="vc vc-3">
+        <div class="vc-art vc-art-both" aria-hidden="true"><img src="assets/course/l04.webp" alt="" loading="lazy"><b>+</b><img class="vc-art-ep2" src="assets/d23/cover_a.jpg" alt="" loading="lazy"><span class="vc-tag">Lessons + the skill</span></div>
         <div class="vc-body">
-          <h3 class="vc-t">The course</h3>
-          <p class="vc-what">You learn it and make every call.</p>
-          <p class="vc-price"><span data-founders><s data-p="c.r">$79</s> <b data-p="c.f">$49</b></span><span data-after hidden><b data-p="c.r">$79</b></span></p>
+          <h3 class="vc-t">The course <span class="vc-best">Skill included</span></h3>
+          <p class="vc-what">17 video lessons, and the Series Skill to make your episodes with.</p>
+          <p class="vc-price"><span data-founders><s data-p="b.r">$89</s> <b data-p="b.f">$59</b></span><span data-after hidden><b data-p="b.r">$89</b></span><em>The <span data-p="s">$24</span> Series Skill is included</em></p>
           <a class="pill vc-buy" href="course.html" data-buy="course" data-place="pick-course">Get the course</a>
         </div>
       </li>
       <li class="vc vc-2">
         <div class="vc-art vc-art-ep" aria-hidden="true"><img src="assets/d23/cover_a.jpg" alt="" loading="lazy"><span class="vc-tag">Finished episodes</span></div>
-        <span class="vc-n" aria-hidden="true">2</span>
         <div class="vc-body">
-          <h3 class="vc-t">The Series Skill</h3>
-          <p class="vc-what">Claude makes the episodes with you.</p>
+          <h3 class="vc-t">Just the Series Skill</h3>
+          <p class="vc-what">Claude makes the episodes with you. No lessons.</p>
           <p class="vc-price"><b data-price>$24</b></p>
           <a class="pill vc-buy" href="#pricing" data-buy="public" data-place="pick-skill">Get the Series Skill</a>
-        </div>
-      </li>
-      <li class="vc vc-3">
-        <div class="vc-art vc-art-both" aria-hidden="true"><img src="assets/course/l04.webp" alt="" loading="lazy"><b>+</b><img class="vc-art-ep2" src="assets/d23/cover_a.jpg" alt="" loading="lazy"><span class="vc-tag">Lessons + episodes</span></div>
-        <span class="vc-n" aria-hidden="true">3</span>
-        <div class="vc-body">
-          <h3 class="vc-t">Both <span class="vc-best">Best value</span></h3>
-          <p class="vc-what">You learn it, and Claude does the work.</p>
-          <p class="vc-price"><span data-founders><s data-p="b.r">$89</s> <b data-p="b.f">$59</b></span><span data-after hidden><s data-p="two.r">$103</s> <b data-p="b.r">$89</b></span><em><span data-p="save">$14</span> less than buying the two</em></p>
-          <a class="pill vc-buy" href="#pricing" data-buy="bundle" data-place="pick-both">Get both</a>
         </div>
       </li>
     </ol>
@@ -469,39 +458,25 @@
       <p class="sec-tag">Pricing</p>
       <h2 id="tiers-h">Pay once. Keep it.</h2>
     </div>
-    <div class="pc-grid">
-      <article class="pc pc-course">
-        <h3 class="pc-t"><span class="pc-dot" aria-hidden="true"></span>The course</h3>
-        <p class="pc-for">Learn how we make it, and make every call yourself.</p>
-        <p class="pc-price"><span data-founders><s data-p="c.r">$79</s><b data-p="c.f">$49</b></span><span data-after hidden><b data-p="c.r">$79</b></span></p>
+    <div class="pc-grid pc-grid-2">
+      <article class="pc pc-both">
+        <h3 class="pc-t"><span class="pc-dot" aria-hidden="true"></span>The course <span class="pc-best">Skill included</span></h3>
+        <p class="pc-for">Learn how we make it, and let the skill do the production.</p>
+        <p class="pc-price"><span data-founders><s data-p="b.r">$89</s><b data-p="b.f">$59</b></span><span data-after hidden><b data-p="b.r">$89</b></span></p>
         <p class="pc-sub"><span data-founders>One-time. Founders' price until Tue 8 Dec.</span><span data-after hidden>One-time. New lessons included.</span></p>
         <a class="pill pill-wide pc-buy" href="course.html" data-buy="course" data-place="pricing-course">Get the course</a>
         <ul class="pc-list">
           <li>17 video lessons in 2 parts, plus Start here</li>
           <li>A task and copy-paste prompts under every video</li>
-          <li>Watch on any device; it picks up where you stopped</li>
+          <li><b>The Series Skill</b>, its engine and every v1 update (<span data-p="s">$24</span> on its own)</li>
           <li>New lessons added at no extra cost</li>
+          <li>Help on our Discord</li>
         </ul>
         <p class="pc-foot"><a href="course.html">See all 17 lessons</a></p>
       </article>
 
-      <article class="pc pc-both">
-        <h3 class="pc-t"><span class="pc-dot" aria-hidden="true"></span>Both <span class="pc-best">Best value</span></h3>
-        <p class="pc-for">Learn the craft, and let the skill do the production.</p>
-        <p class="pc-price"><span data-founders><s data-p="b.r">$89</s><b data-p="b.f">$59</b></span><span data-after hidden><s data-p="two.r">$103</s><b data-p="b.r">$89</b></span></p>
-        <p class="pc-sub">One-time. <span data-p="save">$14</span> less than buying the two.</p>
-        <a class="pill pill-wide pc-buy" href="#pricing" data-buy="bundle" data-place="pricing-both">Get both</a>
-        <ul class="pc-list">
-          <li>Everything in the course</li>
-          <li>Everything in the Series Skill</li>
-          <li>One checkout; both arrive the moment you pay</li>
-          <li>Help on our Discord</li>
-        </ul>
-        <p class="pc-foot"><a href="#pick">How they fit together</a></p>
-      </article>
-
       <article class="pc pc-skill">
-        <h3 class="pc-t"><span class="pc-dot" aria-hidden="true"></span>The Series Skill</h3>
+        <h3 class="pc-t"><span class="pc-dot" aria-hidden="true"></span>Just the Series Skill</h3>
         <p class="pc-for">Claude makes the episodes with you in Claude Code.</p>
         <p class="pc-price"><b data-price>$24</b></p>
         <p class="pc-sub">One-time. Every v1 update included.</p>
@@ -549,9 +524,8 @@
         <p class="lead">Anything else? Email contact@arclabstudios.com or ask in our <a href="https://discord.gg/zkgKehuG62">Discord</a>.</p>
       </div>
       <div class="faq">
-        <details open><summary>Which one should I buy?</summary><p>If you want to understand how a voted series works and make the calls yourself, the course. If you want the hours of production done for you in Claude Code, the Series Skill. Most people want both: the course teaches why every choice works, and the skill does the work. Together they cost <span data-p="save">$14</span> less than buying them one by one.</p></details>
-        <details><summary>What's in the bundle?</summary><p>Everything in the course (17 lessons, the Start here intro, a guide and prompts under every video, new lessons as we add them) and everything in the Series Skill (the skill, its engine, the private GitHub repo, the Discord and every v1 update). One checkout, and both arrive the moment you pay.</p></details>
-        <details><summary>Can I get the other one later?</summary><p>Yes, any time, at its own price. The <span data-p="save">$14</span> saving only applies when you buy both together.</p></details>
+        <details open><summary>The course or just the Series Skill?</summary><p>The course comes with the Series Skill, so you learn why every choice works and the skill does the production. If you only want Claude to make the episodes and don't need the lessons, the Series Skill is <span data-p="s">$24</span> on its own.</p></details>
+        <details><summary>What do I get with the course?</summary><p>17 lessons, the Start here intro, a guide and prompts under every video, and new lessons as we add them. Plus the whole Series Skill: the skill, its engine, the private GitHub repo, the Discord and every v1 update. One checkout, and everything arrives the moment you pay.</p></details>
         <details><summary>Do I need Claude Code for the course?</summary><p>Not to start. The first lesson works in the free Claude chat, and Claude Code comes in from Lesson 2. Part 2 of the course is about growing on Instagram, so you'll want an account there.</p></details>
         <details><summary>Do I need to know how to code?</summary><p>No. The skill writes and runs the code. You make the creative calls and approve three times per episode.</p></details>
         <details><summary>Is this AI video?</summary><p>No. Our rendering code draws every frame: characters, sets, camera and lighting. No AI model makes the pictures. The narration uses the free voice on your computer, or stock voices from your own ElevenLabs account, with no voice cloning.</p></details>
@@ -560,7 +534,7 @@
         <details><summary>How long does an episode take?</summary><p>Most of the time is the skill working: a few hours for a 30 to 40 second episode, mostly without you. Your part is the idea and three approvals.</p></details>
         <details><summary>How do I get it after paying?</summary><p>Straight away. Polar emails your receipt, and your order page has the download, an invite to the private GitHub repo and the Discord link for help. Then the <a href="start.html">setup guide</a> takes about 10 minutes. For the course, your receipt has your course key: sign in at <a href="learn.html">arclabstudios.com/learn</a> and paste it once, then watch on any device.</p></details>
         <details><summary>Are the episodes I make mine?</summary><p>Yes, the original episodes you make are yours, to post and earn from. The skill itself can't be shared or resold.</p></details>
-        <details><summary>What if it doesn't work for me?</summary><p>Email us within 14 days of buying. We'll help you get it running, and if we can't, you get a full refund. For the course, the same 14 days apply if the lessons won't play for you. The bundle is one purchase with one promise: we fix it with you, or refund the whole bundle. Bought at the 40% early-access price? Your 14-day refund still applies. <a href="terms.html#refunds">The details</a>.</p></details>
+        <details><summary>What if it doesn't work for me?</summary><p>Email us within 14 days of buying. We'll help you get it running, and if we can't, you get a full refund. The course and its Series Skill are one purchase with one promise: if the lessons won't play or the skill won't run, we fix it with you, or refund the whole course. Bought at the 40% early-access price? Your 14-day refund still applies. <a href="terms.html#refunds">The details</a>.</p></details>
         <details><summary>Is there a local price where I live?</summary><p>Yes, in many places. Checkout picks it from where you are: for example ₹1,499 in India (GST included), R$99 in Brazil, €22 in Europe and £18 in the UK. The prices on this page show the one for your country. Paying from India? You can pay by UPI or by card.</p></details>
         <details><summary>Is it a Pokémon kit?</summary><p>No. Your Trainer Arc is our unofficial fan series, and it stays free to watch. The skill ships with original characters, sets and sounds only.</p></details>
         <details><summary>What will my card statement say?</summary><p>Polar, our shop, is the seller of record, so the charge may show Polar's name rather than Arc Lab.</p></details>
@@ -594,8 +568,8 @@
   <section class="close" aria-labelledby="close-h">
     <svg class="close-arc" viewBox="14 0 36 64" aria-hidden="true"><g transform="translate(-0.875 -1.75)"><path d="M45 53 V27 A12.5 12.5 0 0 0 20.75 22.72"/><circle cx="29.5" cy="47.2" r="9.6"/></g></svg>
     <h2 id="close-h" class="rv">Make yours.</h2>
-    <a class="pill pill-xl rv" href="#pricing" data-buy="bundle" data-place="close" data-show="public" hidden>Get both<span class="pill-ic" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
-    <p class="fine rv close-fine" data-show="public" hidden>The course and the Series Skill, <span data-founders><span data-p="b.f">$59</span> until Tue 8 Dec</span><span data-after hidden><span data-p="b.r">$89</span></span>, paid once. It works, or your money back.<br>Or just one: <a href="course.html">the course</a> or <a href="#pricing">the Series Skill</a>.</p>
+    <a class="pill pill-xl rv" href="#pricing" data-buy="course" data-place="close" data-show="public" hidden>Get the course<span class="pill-ic" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    <p class="fine rv close-fine" data-show="public" hidden>The course, with the Series Skill included, <span data-founders><span data-p="b.f">$59</span> until Tue 8 Dec</span><span data-after hidden><span data-p="b.r">$89</span></span>, paid once. It works, or your money back.<br>Only want the skill? <a href="#pricing">The Series Skill on its own</a>.</p>
   </section>
 
   <!-- tips: never next to a buy button -->
@@ -629,7 +603,7 @@
   <p class="legal">© 2026 Arc Lab. Your Trainer Arc is an unofficial, fan-made series and is free to watch. Pokémon © Nintendo / Creatures / GAME FREAK / The Pokémon Company. Arc Lab is not affiliated with or endorsed by them, and the Arc Lab Series Skill contains no Pokémon characters, art or sounds. View, viewer and follower counts are from our Instagram insights on 16 November 2026, for the last 30 days; poll counts are from 26 and 27 October.</p>
 </footer>
 
-<a class="sticky-cta" href="#pricing" data-buy="bundle" data-place="sticky" data-show="public" hidden>Get both <b data-founders data-p="b.f">$59</b><b data-after hidden data-p="b.r">$89</b> <span>course + skill</span></a>
+<a class="sticky-cta" href="#pricing" data-buy="course" data-place="sticky" data-show="public" hidden>Get the course <b data-founders data-p="b.f">$59</b><b data-after hidden data-p="b.r">$89</b> <span>skill included</span></a>
 
 <dialog class="join-dialog" id="join-dialog" aria-labelledby="jd-h">
   <div class="jd-head">

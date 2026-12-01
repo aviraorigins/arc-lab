@@ -3,8 +3,9 @@
 // The course's Polar checkout link ("Course: public", made at launch). Empty: the price block, the lesson dates and the
 // founders' question stay hidden and nothing can be bought here. Filled in: they show and the buy button goes to Polar,
 // carrying the visit's link tags. ?course=preview shows the hidden blocks on our own previews, with no working link.
-const COURSE_CHECKOUT = 'https://buy.polar.sh/polar_cl_Z9REUduc9SSzLt11l6YPCM78R99KFIDkEV17w18i2zp';
-// Course + Series Skill together ("Skill + Course", $89, $59 with FOUNDERS until 8 Dec 14:00 UTC), made 1 Dec 2026.
+// Founder, 1 Dec 2026 20:00: the course includes the Series Skill, so it sells the "Skill + Course" product ($89, $59
+// with FOUNDERS until 8 Dec 14:00 UTC). The old course-only link (polar_cl_Z9REUduc9SSzLt11l6YPCM78R99KFIDkEV17w18i2zp) is retired.
+const COURSE_CHECKOUT = 'https://buy.polar.sh/polar_cl_bJA8rHp7FFNy4kJwKYfYpkvIaHofVKk7mrfa90YxGUI';
 const BUNDLE_CHECKOUT = 'https://buy.polar.sh/polar_cl_bJA8rHp7FFNy4kJwKYfYpkvIaHofVKk7mrfa90YxGUI';
 
 (() => {

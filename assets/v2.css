@@ -1492,3 +1492,20 @@ s.was { color: var(--dim); text-decoration: line-through 2px var(--red); margin-
 .vc-price { margin-top: auto; }
 @media (max-width: 400px) { .vc-art { height: 140px; } }.vc-tag { left: auto; right: 10px; bottom: auto; top: 10px; }
 .vc-art-both .vc-tag { right: auto; left: 10px; }
+
+/* ---- one offer (1 Dec, 20:00, founder): the course includes the Series Skill. Two cards instead of three: the course
+   (gold, wider, first) and the skill on its own (quiet). ---- */
+.vote.vote-2 { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); max-width: 1040px; margin-inline: auto; }
+.vote.vote-2 .vc-3 { grid-column: auto; order: 0; }
+.vote.vote-2 .vc-body { gap: 10px; }
+.pc-grid.pc-grid-2 { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); max-width: 920px; margin-inline: auto; }
+.pc-both .pc-list li b { color: var(--gold); font-weight: 700; }
+.course-page .cp-price.cp-price-1, .course-page .cp-price:has(.cp-one) { grid-template-columns: minmax(0, 620px); }
+.course-page .cp-one { margin-top: 22px; }
+@media (max-width: 760px) {
+  .vote.vote-2 { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 980px) {
+  .pc-grid.pc-grid-2 { grid-template-columns: minmax(0, 1fr); max-width: 560px; }
+  .course-page .cp-one { margin-top: 22px; }
+}
