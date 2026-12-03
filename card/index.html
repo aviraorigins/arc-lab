@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cloud.umami.is; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src https://gateway.umami.is; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Trainer Card · Your Trainer Arc</title>
+<meta name="description" content="For subscribers of Your Trainer Arc: make your own Trainer Card.">
+<meta name="theme-color" content="#0B0E1A">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/favicon.svg?v=2" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/Oswald-Variable.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="../assets/fonts/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/card/card.css?v=1">
+<script defer src="../assets/links.js?v=1"></script>
+<script type="module" src="../assets/card/card.js?v=1"></script>
+</head>
+<body>
+<main class="tc">
+  <section id="lock" class="lock" hidden>
+    <p class="tag">Your Trainer Arc · subscribers</p>
+    <h1>Your Trainer Card</h1>
+    <p class="lede">A thank-you for subscribing. Enter this month’s code from the subscriber channel to make yours.</p>
+    <form id="lock-form" class="lock-form" novalidate>
+      <label for="code">This month’s code</label>
+      <div class="lock-row">
+        <input id="code" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="24" required>
+        <button class="btn" type="submit">Open</button>
+      </div>
+      <p id="lock-msg" class="msg" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section id="maker" class="maker" hidden>
+    <div class="head">
+      <p class="tag">Your Trainer Arc · subscribers</p>
+      <h1>Make your Trainer Card</h1>
+      <p class="lede">Type your trainer name, pick your starter, and save the card for your Story.</p>
+    </div>
+    <div class="preview">
+      <canvas id="live" role="img" aria-label="Your Trainer Card, updating as you type"></canvas>
+    </div>
+    <div class="controls">
+
+      <div class="field">
+        <label for="tname">Trainer name</label>
+        <input id="tname" maxlength="12" autocomplete="nickname" autocapitalize="characters" spellcheck="false" placeholder="Up to 12 letters">
+        <p class="hint">Your name stays on your phone. It’s never sent to us.</p>
+      </div>
+
+      <fieldset class="field">
+        <legend>Starter</legend>
+        <div class="picks">
+          <label class="pick"><input type="radio" name="starter" value="bulbasaur"><canvas data-kind="bulbasaur" aria-hidden="true"></canvas><span>Bulbasaur</span></label>
+          <label class="pick"><input type="radio" name="starter" value="charmander" checked><canvas data-kind="charmander" aria-hidden="true"></canvas><span>Charmander</span></label>
+          <label class="pick"><input type="radio" name="starter" value="squirtle"><canvas data-kind="squirtle" aria-hidden="true"></canvas><span>Squirtle</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="field">
+        <legend>Size</legend>
+        <div class="sizes">
+          <label class="seg"><input type="radio" name="size" value="story" checked><span>Story</span></label>
+          <label class="seg"><input type="radio" name="size" value="square"><span>Square</span></label>
+        </div>
+      </fieldset>
+
+      <button id="save" class="btn btn-big" type="button" disabled>Save card</button>
+      <p id="done" class="msg" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <p class="legal">Your Trainer Arc is an unofficial, fan-made series and is free to watch. Pokémon © Nintendo / Creatures / GAME FREAK / The Pokémon Company. Not affiliated with or endorsed by them.</p>
+</main>
+</body>
+</html>
