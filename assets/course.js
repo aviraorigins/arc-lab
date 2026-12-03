@@ -7,6 +7,8 @@
 // with FOUNDERS until 8 Dec 14:00 UTC). The old course-only link (polar_cl_Z9REUduc9SSzLt11l6YPCM78R99KFIDkEV17w18i2zp) is retired.
 const COURSE_CHECKOUT = 'https://buy.polar.sh/polar_cl_bJA8rHp7FFNy4kJwKYfYpkvIaHofVKk7mrfa90YxGUI';
 const BUNDLE_CHECKOUT = 'https://buy.polar.sh/polar_cl_bJA8rHp7FFNy4kJwKYfYpkvIaHofVKk7mrfa90YxGUI';
+// The course alone for people who already own the Series Skill (3 Dec 2026, "your $24 counts"): $65, $35 with FOUNDERS.
+const OWNER_CHECKOUT = 'https://buy.polar.sh/polar_cl_4KvUpIyG1fLhdrAHlDMtDRvxlwZSZBjraODIn1yG3fi';
 
 (() => {
   const preview = new URLSearchParams(location.search).get('course') === 'preview';
@@ -20,6 +22,7 @@ const BUNDLE_CHECKOUT = 'https://buy.polar.sh/polar_cl_bJA8rHp7FFNy4kJwKYfYpkvIa
   });
   wire('course', COURSE_CHECKOUT, 'buy-course');
   wire('bundle', BUNDLE_CHECKOUT, 'buy-bundle');
+  wire('owner', OWNER_CHECKOUT, 'buy-owner');
 })();
 
 (() => {

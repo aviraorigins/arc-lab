@@ -33,6 +33,8 @@ const CHECKOUT = {
   // (polar_cl_Z9REUduc9SSzLt11l6YPCM78R99KFIDkEV17w18i2zp) is no longer used anywhere on the site.
   course: 'https://buy.polar.sh/polar_cl_bJA8rHp7FFNy4kJwKYfYpkvIaHofVKk7mrfa90YxGUI',
   bundle: 'https://buy.polar.sh/polar_cl_bJA8rHp7FFNy4kJwKYfYpkvIaHofVKk7mrfa90YxGUI',
+  // the course alone, for people who already own the skill (3 Dec 2026, "your $24 counts"): $65, $35 with FOUNDERS
+  owner: 'https://buy.polar.sh/polar_cl_4KvUpIyG1fLhdrAHlDMtDRvxlwZSZBjraODIn1yG3fi',
 };
 // Black Friday (founder, 23 Nov 2026: one public sale, 30% off; started early on 23 Nov ~3:40 PM IST at the founder's ask, ends Mon 30 Nov 23:59 IST). Polar code BLACKFRIDAY30 is
 // live only between these times; during them every buy button uses its link and fx.js shows the sale price with the

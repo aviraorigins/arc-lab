@@ -95,12 +95,14 @@
   // ---------- the course and the bundle in the same currency (1 Dec 2026) ----------
   // Founder: "keep regional pricing", and never mix currencies on one page. Read from Polar on 1 Dec 2026: course and
   // bundle prices per currency, and the FOUNDERS code's fixed amount off in each (until 8 Dec 14:00 UTC). If a price
-  // changes in Polar, change it here too. [symbol, course, course with FOUNDERS, bundle, bundle with FOUNDERS, skill, off]
+  // changes in Polar, change it here too. [symbol, course alone, course alone with FOUNDERS, course with the skill,
+  // course with the skill with FOUNDERS, skill, off]. 3 Dec 2026 (founder: "$35, $24 counts", "make it regional"): the
+  // course alone is for skill owners and always costs the course-with-skill price minus the skill, in every currency.
   const REGION = {
-    usd: ['$', 79, 49, 89, 59, 24, 30], eur: ['€', 72, 45, 81, 54, 22, 27], gbp: ['£', 59, 37, 66, 44, 18, 22],
-    cad: ['C$', 112, 69, 125, 82, 33, 43], aud: ['A$', 112, 70, 125, 83, 34, 42], inr: ['₹', 4999, 3699, 5499, 4199, 1499, 1300],
-    brl: ['R$', 269, 165, 292, 188, 99, 104], mxn: ['MX$', 919, 579, 949, 609, 279, 340],
-    idr: ['Rp', 899000, 549000, 1149000, 799000, 269000, 350000], php: ['₱', 3149, 1949, 3299, 2099, 949, 1200],
+    usd: ['$', 65, 35, 89, 59, 24, 30], eur: ['€', 59, 32, 81, 54, 22, 27], gbp: ['£', 48, 26, 66, 44, 18, 22],
+    cad: ['C$', 92, 49, 125, 82, 33, 43], aud: ['A$', 91, 49, 125, 83, 34, 42], inr: ['₹', 4000, 2700, 5499, 4199, 1499, 1300],
+    brl: ['R$', 193, 89, 292, 188, 99, 104], mxn: ['MX$', 670, 330, 949, 609, 279, 340],
+    idr: ['Rp', 880000, 530000, 1149000, 799000, 269000, 350000], php: ['₱', 2350, 1150, 3299, 2099, 949, 1200],
   };
   if (cur !== 'usd' && REGION[cur]) {
     const [sym, cr, cf, br, bf, sk, off] = REGION[cur];
