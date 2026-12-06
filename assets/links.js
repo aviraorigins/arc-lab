@@ -109,6 +109,7 @@ const SITE_HOST = 'arclabstudios.com';
   document.addEventListener('click', (e) => {
     const el = e.target.closest && e.target.closest('a, button');
     if (!el) return;
+    if (el.dataset.count) { window.arcCount(el.dataset.count, { place: el.dataset.place || '', phase: phase() }); return; }
     if (el.dataset.buy) { window.arcCount('buy', { product: el.dataset.buy, place: el.dataset.place || '', phase: phase() }); return; }
     if (el.hasAttribute('data-join')) { window.arcCount('join-open', { place: el.dataset.place || '', phase: phase() }); return; }
     const href = el.getAttribute('href') || '';
