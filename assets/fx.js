@@ -18,11 +18,11 @@
   // ---------- the price in the visitor's own currency ----------
   // Polar's checkout picks the currency from where the buyer connects; we can't see that, so we read the device's time
   // zone (no outside service, nothing sent anywhere) and show the matching Polar price. Prices as set in Polar on
-  // 16 Nov 2026 (India ₹1,499 and Brazil R$99 from 16 Nov); if they change in Polar, change them here too.
+  // 16 Nov 2026 (Brazil R$99 from 16 Nov; India ₹1,049 from 9 Dec, founder's yes); if they change in Polar, change them here too.
   // `was` = $24 converted at mid-Nov 2026 rates (₹85, R$5.6, MX$18, Rp17,300, ₱62.9), rounded down; only where the local price is 25%+ under $24. ?cur=inr (etc.) previews one.
   const PRICES = {
     usd: { p: '$24', note: '' },
-    inr: { p: '₹1,499', was: '₹2,000', note: 'Price for India, GST included. Pay by UPI or card.' },
+    inr: { p: '₹1,049', was: '₹2,000', note: 'Price for India, GST included. Pay by UPI or card.' },
     eur: { p: '€22', note: 'Price for the euro area.' },
     gbp: { p: '£18', note: 'Price for the UK.' },
     cad: { p: 'C$33', note: 'Price for Canada.' },
@@ -100,7 +100,7 @@
   // course alone is for skill owners and always costs the course-with-skill price minus the skill, in every currency.
   const REGION = {
     usd: ['$', 65, 35, 89, 59, 24, 30], eur: ['€', 59, 32, 81, 54, 22, 27], gbp: ['£', 48, 26, 66, 44, 18, 22],
-    cad: ['C$', 92, 49, 125, 82, 33, 43], aud: ['A$', 91, 49, 125, 83, 34, 42], inr: ['₹', 4000, 2700, 5499, 4199, 1499, 1300],
+    cad: ['C$', 92, 49, 125, 82, 33, 43], aud: ['A$', 91, 49, 125, 83, 34, 42], inr: ['₹', 4000, 2700, 5499, 4199, 1049, 1300],
     brl: ['R$', 193, 89, 292, 188, 99, 104], mxn: ['MX$', 670, 330, 949, 609, 279, 340],
     idr: ['Rp', 880000, 530000, 1149000, 799000, 269000, 350000], php: ['₱', 2350, 1150, 3299, 2099, 949, 1200],
   };
